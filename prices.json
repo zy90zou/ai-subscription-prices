@@ -1,0 +1,159 @@
+{
+  "last_verified": "2026-12-03",
+  "source": "https://aisubmart.com/en/",
+  "plans": [
+    {
+      "vendor": "OpenAI",
+      "tier": "ChatGPT Plus",
+      "monthly_usd": 20,
+      "annual_usd": null,
+      "api_included": false,
+      "notes": "5-hour rolling limits; GPT-6.1 Sol; separate API billing",
+      "reference": "https://aisubmart.com/en/post-chatgpt-plus-guide"
+    },
+    {
+      "vendor": "OpenAI",
+      "tier": "ChatGPT Pro 100",
+      "monthly_usd": 100,
+      "annual_usd": null,
+      "api_included": false,
+      "notes": "No 5-hour wall; excludes Ultrafast",
+      "reference": "https://aisubmart.com/en/post-chatgpt-pro-three-tiers"
+    },
+    {
+      "vendor": "OpenAI",
+      "tier": "ChatGPT Pro 200",
+      "monthly_usd": 200,
+      "annual_usd": null,
+      "api_included": false,
+      "notes": "Shared Work + Codex pool; selective Ultrafast at 8x quota burn",
+      "reference": "https://aisubmart.com/en/post-chatgpt-ultrafast-8x-burn-rate"
+    },
+    {
+      "vendor": "OpenAI",
+      "tier": "ChatGPT Pro 500",
+      "monthly_usd": 500,
+      "annual_usd": null,
+      "api_included": false,
+      "notes": "Highest Work + Codex ceiling; full flagship Ultrafast",
+      "reference": "https://aisubmart.com/en/post-chatgpt-ultrafast-8x-burn-rate"
+    },
+    {
+      "vendor": "Anthropic",
+      "tier": "Claude Pro",
+      "monthly_usd": 20,
+      "annual_usd": 200,
+      "api_included": false,
+      "notes": "1x baseline (5h + weekly); Claude Code included",
+      "reference": "https://aisubmart.com/en/post-claude-pro-guide"
+    },
+    {
+      "vendor": "Anthropic",
+      "tier": "Claude Max",
+      "monthly_usd": 100,
+      "annual_usd": null,
+      "api_included": true,
+      "notes": "5x Pro usage + $100 monthly API credits",
+      "reference": "https://aisubmart.com/en/post-max-vs-pro-hundred"
+    },
+    {
+      "vendor": "Anthropic",
+      "tier": "Claude Ultra",
+      "monthly_usd": 200,
+      "annual_usd": null,
+      "api_included": true,
+      "notes": "10x weekly Pro + $200 monthly API credits; 5-hour cap lifted for verified accounts",
+      "reference": "https://aisubmart.com/en/post-claude-ultra-renamed"
+    },
+    {
+      "vendor": "Google",
+      "tier": "Google AI Plus",
+      "monthly_usd": 4.99,
+      "annual_usd": null,
+      "api_included": false,
+      "notes": "2x free limits; Pro models removed",
+      "reference": "https://aisubmart.com/en/post-google-ai-plus-downgrade"
+    },
+    {
+      "vendor": "Google",
+      "tier": "Google AI Pro",
+      "monthly_usd": 19.99,
+      "annual_usd": 199.99,
+      "api_included": false,
+      "notes": "4x limits, 5 TB storage, Gemini 4 Argon access in IDE",
+      "reference": "https://aisubmart.com/en/post-google-ai-plans-guide"
+    },
+    {
+      "vendor": "Google",
+      "tier": "Google AI Ultra",
+      "monthly_usd": 199.99,
+      "annual_usd": null,
+      "api_included": false,
+      "notes": "5x-20x Pro limits; includes YouTube Premium family perk in eligible countries",
+      "reference": "https://aisubmart.com/en/post-ai-ultra-youtube-premium-family"
+    },
+    {
+      "vendor": "Cursor",
+      "tier": "Plus",
+      "monthly_usd": 8,
+      "annual_usd": 80,
+      "api_included": false,
+      "notes": "1x starter native pool",
+      "reference": "https://aisubmart.com/en/post-cursor-four-tier-pricing-api-bill"
+    },
+    {
+      "vendor": "Cursor",
+      "tier": "Premium",
+      "monthly_usd": 30,
+      "annual_usd": 300,
+      "api_included": false,
+      "notes": "Replaces $20 Pro; 4x Plus pool + cloud agents, Origin hosting, Bugbot; third-party models may bill API rates",
+      "reference": "https://aisubmart.com/en/post-cursor-four-tier-pricing-api-bill"
+    },
+    {
+      "vendor": "Cursor",
+      "tier": "Super",
+      "monthly_usd": 100,
+      "annual_usd": 1000,
+      "api_included": false,
+      "notes": "15x Plus pool + priority peak-time access",
+      "reference": "https://aisubmart.com/en/post-cursor-four-tier-pricing-api-bill"
+    },
+    {
+      "vendor": "Cursor",
+      "tier": "Ultra",
+      "monthly_usd": 200,
+      "annual_usd": 2000,
+      "api_included": false,
+      "notes": "50x Plus pool + earliest access to upcoming models",
+      "reference": "https://aisubmart.com/en/post-cursor-four-tier-pricing-api-bill"
+    },
+    {
+      "vendor": "Perplexity",
+      "tier": "Education Pro",
+      "monthly_usd": 10,
+      "annual_usd": null,
+      "api_included": false,
+      "notes": "SheerID verified students and educators; core Pro access",
+      "reference": "https://aisubmart.com/en/post-perplexity-max-computer-credits"
+    },
+    {
+      "vendor": "Perplexity",
+      "tier": "Pro",
+      "monthly_usd": 20,
+      "annual_usd": 200,
+      "api_included": false,
+      "notes": "Extended Pro Search, Deep Research, weekly built-in Computer quota",
+      "reference": "https://aisubmart.com/en/post-perplexity-pro-what-you-pay"
+    },
+    {
+      "vendor": "Perplexity",
+      "tier": "Max",
+      "monthly_usd": 200,
+      "annual_usd": 2000,
+      "api_included": false,
+      "notes": "Includes 10,000 monthly Computer credits (~$100 value) and Model Council",
+      "reference": "https://aisubmart.com/en/post-perplexity-max-computer-credits"
+    }
+  ]
+}
