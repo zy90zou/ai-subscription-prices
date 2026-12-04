@@ -2,6 +2,10 @@
 
 All notable pricing, quota, and billing policy changes tracked in this repository.
 
+## 2026-12-04
+- Added Google Antigravity Dec 3 Hong Kong & Macau launch details (direct access, HKD tiers ~HK$38 / HK$158 / HK$799, Gemini 4 model split, 3-layer region alignment, and Claude's continued restriction).
+- Added GitHub Actions daily RSS auto-sync workflow (`.github/workflows/sync.yml` + `scripts/sync_readme.py`) keeping `README.md`, `README.en.md`, and `latest-posts.json` updated automatically.
+
 ## 2026-12-03 (Update 2)
 - Added full Simplified Chinese `README.md` as default homepage with English edition at `README.en.md`.
 - Added GitHub Copilot AI Credits ($10 Pro / $39 Pro+ / $100 Max), Runway/Kling/Midjourney post-Sora video pricing, and Windsurf/Devin/Replit Agent billing comparisons.

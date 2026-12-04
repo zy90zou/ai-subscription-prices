@@ -1,5 +1,5 @@
 {
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-04",
   "source": "https://aisubmart.com/en/",
   "plans": [
     {
@@ -71,7 +71,7 @@
       "monthly_usd": 4.99,
       "annual_usd": null,
       "api_included": false,
-      "notes": "2x free limits; Pro models removed",
+      "notes": "2x free limits; Pro models removed; HK/Macau Antigravity ~HK$38/mo (Gemini 4 Hydrogen only)",
       "reference": "https://aisubmart.com/en/post-google-ai-plus-downgrade"
     },
     {
@@ -80,7 +80,7 @@
       "monthly_usd": 19.99,
       "annual_usd": 199.99,
       "api_included": false,
-      "notes": "4x limits, 5 TB storage, Gemini 4 Argon access in IDE",
+      "notes": "4x limits, 5 TB storage, Gemini 4 Argon/Neon/Carbon in IDE; HK/Macau Antigravity ~HK$158/mo",
       "reference": "https://aisubmart.com/en/post-google-ai-plans-guide"
     },
     {
@@ -89,7 +89,7 @@
       "monthly_usd": 199.99,
       "annual_usd": null,
       "api_included": false,
-      "notes": "5x-20x Pro limits; includes YouTube Premium family perk in eligible countries",
+      "notes": "5x-20x Pro limits; YouTube Premium family perk; HK/Macau Antigravity ~HK$799/mo",
       "reference": "https://aisubmart.com/en/post-ai-ultra-youtube-premium-family"
     },
     {

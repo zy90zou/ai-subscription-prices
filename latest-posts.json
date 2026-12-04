@@ -1,0 +1,129 @@
+{
+  "latest_post_date": "2026-12-04",
+  "source_zh": "https://aisubmart.com/feed.xml",
+  "source_en": "https://aisubmart.com/en/feed.xml",
+  "zh": [
+    {
+      "date": "2026-12-04",
+      "title": "12 月 3 日谷歌反重力（Antigravity）正式开放港澳：Gemini 4 可直连，Claude 仍受限",
+      "url": "https://aisubmart.com/post-gemini-claude-hong-kong-macau-availability",
+      "summary": "12 月 3 日谷歌反重力正式把香港、澳门列入支持地区，免 VPN 直连；但高阶 Gemini 4 要付港币 Pro，Claude 仍受限。"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "¥60 买 ChatGPT Plus 成品号靠谱吗？到手必做的 3 件事和质保边界",
+      "url": "https://aisubmart.com/post-budget-chatgpt-plus-ready-account-guide",
+      "summary": "官网 $20 的 Plus，¥60 成品号能省一半多。买前看清独享、28–30 天时长、1 分钟改 2FA 和全程质保怎么赔。"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Windsurf、Devin、Replit Agent 三套计费账：写代码的钱怎么花最稳",
+      "url": "https://aisubmart.com/post-windsurf-devin-replit-agent-pricing",
+      "summary": "Windsurf 改日/周配额，Devin 走 ACU 超额计费，Replit Agent 把月费折成等额积分。一篇算清三家编程代理怎么选。"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Sora 停服、Runway 取消无限档：AI 视频订阅的钱现在该给谁",
+      "url": "https://aisubmart.com/post-runway-kling-midjourney-video-math",
+      "summary": "Sora 消费端与 API 停服，Runway 下架无限档改推 $95 Max。横评 Runway、可灵与 Midjourney 配额。"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "GitHub Copilot 砍掉高级请求次数改按积分扣：Pro $10 到 Max $100 怎么选",
+      "url": "https://aisubmart.com/post-github-copilot-ai-credits-shift",
+      "summary": "GitHub Copilot 改按 AI Credits（1 分 = $0.01）扣费。Pro $10 给 1,500 分，行内补全仍无限。"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "开一次 Ultrafast 扣 8 倍额度：Pro 200 和 Pro 500 怎么两天见底",
+      "url": "https://aisubmart.com/post-chatgpt-ultrafast-8x-burn-rate",
+      "summary": "Ultrafast 按标准模式 8 倍扣额度（积分路径 6 倍）。Pro 100 不含此模式，Pro 200 仅限 Codex 指定模型。"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Perplexity Max $200 拆账：10,000 Computer 积分，还是 $20 Pro 就够",
+      "url": "https://aisubmart.com/post-perplexity-max-computer-credits",
+      "summary": "Perplexity Max 月费 $200，核心是 10,000 Computer 积分（约 $100）。不跑代理，买 $20 Pro 更划算。"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Cursor 砍掉 $20 Pro 换新四档：为什么选了 $30 还要另付 API 账单",
+      "url": "https://aisubmart.com/post-cursor-four-tier-pricing-api-bill",
+      "summary": "Cursor 取消 $20 Pro，改推 $8/$30/$100/$200 四档。原生池只包主力模型，第三方模型另按 API 计费。"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Claude 弹出 KYC 身份或门户认证卡住了？韩国 KCB 双通道自助过验方案",
+      "url": "https://aisubmart.com/post-claude-kyc-verification-solution",
+      "summary": "Claude 弹出身份验证或门户验证，可用韩国 KCB Phone 双通道自助提链解决，一般 10 分钟内处理。附 5 步操作与 IP 避坑。"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "规划器挑 Claude，执行器挑 Gemini，免费档没这个开关",
+      "url": "https://aisubmart.com/post-antigravity-orchestrator-paid-only",
+      "summary": "11 月 30 日 Antigravity 把规划和执行拆成两个模型，付费档能分别指定；同一天免费档被砍到只剩一个 Hydrogen。"
+    }
+  ],
+  "en": [
+    {
+      "date": "2026-12-04",
+      "title": "Google Antigravity opened to Hong Kong and Macau on Dec 3: Gemini 4 works directly, Claude stays restricted",
+      "url": "https://aisubmart.com/en/post-gemini-claude-hong-kong-macau-availability",
+      "summary": "On Dec 3, Google added Hong Kong and Macau to Antigravity for direct VPN-free access. Neon/Carbon need AI Pro (~HK$158); Claude stays restricted."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Windsurf, Devin, and Replit Agent: three billing models compared",
+      "url": "https://aisubmart.com/en/post-windsurf-devin-replit-agent-pricing",
+      "summary": "Windsurf uses daily/weekly quotas, Devin meters overages in ACUs, and Replit Agent converts fees into credits. Compare where $20 goes furthest."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "GitHub Copilot replaced premium requests with AI Credits: $10 Pro to $100 Max",
+      "url": "https://aisubmart.com/en/post-github-copilot-ai-credits-shift",
+      "summary": "GitHub Copilot moved from Premium Request Units to AI Credits ($0.01/credit). Pro ($10) includes 1,500 credits; inline completions stay unlimited."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Can you trust a $8-$9 ChatGPT Plus ready account? 3 setup checks and warranty terms",
+      "url": "https://aisubmart.com/en/post-budget-chatgpt-plus-ready-account-guide",
+      "summary": "A ready-made ChatGPT Plus account around ¥60 (~$8.5) cuts list price in half. Check warranty scope, 1-minute 2FA swap, and recording rules first."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "After Sora shut down and Runway dropped Unlimited: comparing AI video plans",
+      "url": "https://aisubmart.com/en/post-runway-kling-midjourney-video-math",
+      "summary": "OpenAI shut down Sora and Runway retired Unlimited for $95 Max. Compare Runway, Kling AI, and Midjourney renewal pricing, credits, and rollover rules."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Stuck on Claude KYC or Verification Portal? Self-serve KCB Phone walkthrough",
+      "url": "https://aisubmart.com/en/post-claude-kyc-verification-solution",
+      "summary": "Hit Claude Persona KYC or Verification Portal? Use our self-serve Korea KCB Phone link submission, handled in ~10 minutes during service hours."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Perplexity Max at $200: what 10,000 Computer credits actually buy",
+      "url": "https://aisubmart.com/en/post-perplexity-max-computer-credits",
+      "summary": "Perplexity Max costs $200/month with 10,000 Computer credits (~$100 value) and Model Council. Without heavy agents, $20 Pro or $10 Education Pro wins."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Cursor replaced $20 Pro with four tiers, and third-party models bill extra",
+      "url": "https://aisubmart.com/en/post-cursor-four-tier-pricing-api-bill",
+      "summary": "Cursor dropped $20 Pro for Plus ($8), Premium ($30), Super ($100), and Ultra ($200). Native pools cover core models; third-party models can bill extra."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "ChatGPT Ultrafast burns 8x quota: how Pro 200 and 500 run dry",
+      "url": "https://aisubmart.com/en/post-chatgpt-ultrafast-8x-burn-rate",
+      "summary": "ChatGPT Ultrafast speeds up output at 8x standard quota burn (6x on credit paths). Pro 100 excludes it; Pro 200 unlocks select Codex runs."
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Your Gmail connector has until February to change lanes",
+      "url": "https://aisubmart.com/en/post-workspace-mcp-agent-gateway",
+      "summary": "Google made eight Workspace MCP servers generally available on Nov 24. From February 2027, agents that skip them get free-tier quota only."
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 
 > 长期追踪 **ChatGPT（Plus / Pro 100 / 200 / 500）**、**Claude（Pro / Max / Ultra）**、**Gemini（AI Plus / Pro / Ultra）**、**Cursor**、**GitHub Copilot**、**Perplexity**、**Runway / 可灵 / Midjourney**、**Windsurf / Devin / Replit** 等主流 AI 会员的官方定价、隐藏扣率与额度变动。
 >
-> - **最新核对日期**：2026-12-03
+> - **最新核对日期**：2026-12-04
 > - **完整实测文章（中英双语 100+ 篇）**：[AI订阅指南（aisubmart.com）](https://aisubmart.com/)
 > - **每日实时价目表（代充 / 独享成品号）**：[查看今日价目表](https://aisubmart.com/price)
 > - **Claude 弹 KYC / 门户验证自助解决**：[查看韩国 KCB 过验方案](https://aisubmart.com/post-claude-kyc-verification-solution)
@@ -35,7 +35,7 @@
 
 ---
 
-## 二、付费前最容易忽略的 6 条隐藏规则
+## 二、付费前最容易忽略的 7 条隐藏规则
 
 1. **ChatGPT Ultrafast = 8 倍扣额度**（部分积分路径 6 倍）：全程开着写两天代码，就能把 Pro 200 一个月的池子提前抽干（[详解](https://aisubmart.com/post-chatgpt-ultrafast-8x-burn-rate)）。
 2. **Cursor 砍掉 $20 Pro，且外部模型另收 API 费**：在 IDE 里切到特定 Claude / GPT / Gemini 外部配置会绕开原生池按量扣费（[详解](https://aisubmart.com/post-cursor-four-tier-pricing-api-bill)）。
@@ -43,10 +43,30 @@
 4. **Claude Ultra 取消 5 小时窗需要账号自动验证**：进 `Settings → Usage` 看有没有「Current session」条，没有才算真正解锁（[详解](https://aisubmart.com/post-claude-ultra-renamed)）。
 5. **手机验证名额上限**：Claude 和 OpenAI 都是 1 个手机号最多绑 3 个账号，OpenAI 删号不退名额（[详解](https://aisubmart.com/post-claude-phone-three-accounts)）。
 6. **Claude 弹出 KYC / 门户验证切忌开着页面切 IP**：必须先彻底关闭 Claude 网页端和桌面客户端，再切韩国 IP，否则成功率至少降一半（[完整 5 步方案](https://aisubmart.com/post-claude-kyc-verification-solution)）。
+7. **谷歌反重力（Antigravity）12 月 3 日正式开放港澳，但三层区服对齐收紧**：香港/澳门可免代理直连（Plus 约 HK$38、Pro 约 HK$158 解锁 Gemini 4 Neon/Carbon、Ultra 约 HK$799），账号区服/IP/账单地址不一致更易触发风控；Anthropic 全线仍限制港澳，反重力内的 Claude 模型依旧不可用（[港澳实测与对照](https://aisubmart.com/post-gemini-claude-hong-kong-macau-availability)）。
 
 ---
 
-## 三、国内用户开通与避坑入口
+## 三、最新实测与变动文章（每日自动同步）
+
+<!-- AUTO-LATEST-ZH:START -->
+- `2026-12-04` · [12 月 3 日谷歌反重力（Antigravity）正式开放港澳：Gemini 4 可直连，Claude 仍受限](https://aisubmart.com/post-gemini-claude-hong-kong-macau-availability)
+- `2026-12-03` · [¥60 买 ChatGPT Plus 成品号靠谱吗？到手必做的 3 件事和质保边界](https://aisubmart.com/post-budget-chatgpt-plus-ready-account-guide)
+- `2026-12-03` · [Windsurf、Devin、Replit Agent 三套计费账：写代码的钱怎么花最稳](https://aisubmart.com/post-windsurf-devin-replit-agent-pricing)
+- `2026-12-03` · [Sora 停服、Runway 取消无限档：AI 视频订阅的钱现在该给谁](https://aisubmart.com/post-runway-kling-midjourney-video-math)
+- `2026-12-03` · [GitHub Copilot 砍掉高级请求次数改按积分扣：Pro $10 到 Max $100 怎么选](https://aisubmart.com/post-github-copilot-ai-credits-shift)
+- `2026-12-02` · [开一次 Ultrafast 扣 8 倍额度：Pro 200 和 Pro 500 怎么两天见底](https://aisubmart.com/post-chatgpt-ultrafast-8x-burn-rate)
+- `2026-12-02` · [Perplexity Max $200 拆账：10,000 Computer 积分，还是 $20 Pro 就够](https://aisubmart.com/post-perplexity-max-computer-credits)
+- `2026-12-02` · [Cursor 砍掉 $20 Pro 换新四档：为什么选了 $30 还要另付 API 账单](https://aisubmart.com/post-cursor-four-tier-pricing-api-bill)
+- `2026-12-02` · [Claude 弹出 KYC 身份或门户认证卡住了？韩国 KCB 双通道自助过验方案](https://aisubmart.com/post-claude-kyc-verification-solution)
+- `2026-11-30` · [规划器挑 Claude，执行器挑 Gemini，免费档没这个开关](https://aisubmart.com/post-antigravity-orchestrator-paid-only)
+<!-- AUTO-LATEST-ZH:END -->
+
+> 以上列表由 GitHub Actions 每日自动同步自 [aisubmart.com/feed.xml](https://aisubmart.com/feed.xml)，机器可读版见 [`latest-posts.json`](./latest-posts.json)。
+
+---
+
+## 四、国内用户开通与避坑入口
 
 - **不想自己折腾外币卡？先看账再下单**：[直充、代充、成品号与合租对比](https://aisubmart.com/post-account-vs-topup-vs-direct)
 - **ChatGPT Plus 绑卡被拒排查**：[6 步逐项排查清单](https://aisubmart.com/post-chatgpt-plus-payment-declined)
@@ -55,6 +75,6 @@
 
 ---
 
-## 四、纠错与更新
+## 五、纠错与更新
 
 所有价格与规则均对照各厂商官方定价页与帮助中心核对。如发现官方最新调价或额度变动，欢迎直接提 Issue / PR。
