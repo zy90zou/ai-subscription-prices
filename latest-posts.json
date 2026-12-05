@@ -1,8 +1,32 @@
 {
-  "latest_post_date": "2026-12-04",
+  "latest_post_date": "2026-12-05",
   "source_zh": "https://aisubmart.com/feed.xml",
   "source_en": "https://aisubmart.com/en/feed.xml",
   "zh": [
+    {
+      "date": "2026-12-05",
+      "title": "SheerID 学生认证机器人靠谱吗：批量封号风险、2026 正规学生优惠与平价替代",
+      "url": "https://aisubmart.com/post-sheerid-student-bot-risks-guide",
+      "summary": "Telegram SheerID 学生认证机器人靠谱吗？拆解批量复审封号风险、2026 四大主流 AI 学生优惠与非学生合法低价替代方案。"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Google AI 退款与取消自动续费实操：官网、Play 与苹果三条渠道对照",
+      "url": "https://aisubmart.com/post-google-ai-refund-cancel-guide",
+      "summary": "Google AI Pro 或 Ultra 扣错费怎么退款？按官网、Google Play 与 Apple 三条渠道拆解退款窗口、取消续费与云盘备份。"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Gemini Pro 成品号与 Jio 成品号怎么选：低价来源、回收风险与 4 项验号步骤",
+      "url": "https://aisubmart.com/post-gemini-pro-jio-ready-account-guide",
+      "summary": "Gemini Pro 成品号与 Jio 印度运营商成品号差在哪？对比回收风险、5 TB 空间归属与 4 项到手验号步骤，买前先算清稳不稳。"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "2026 年终与圣诞 AI 会员有折扣吗：6 家主流平台真实省钱账与续费避坑",
+      "url": "https://aisubmart.com/post-ai-year-end-christmas-deals-2026",
+      "summary": "2026 圣诞和年底，ChatGPT、Claude、Google AI、Cursor、Perplexity 有促销吗？算清年付真省多少与续费避坑。"
+    },
     {
       "date": "2026-12-04",
       "title": "12 月 3 日谷歌反重力（Antigravity）正式开放港澳：Gemini 4 可直连，Claude 仍受限",
@@ -38,33 +62,33 @@
       "title": "开一次 Ultrafast 扣 8 倍额度：Pro 200 和 Pro 500 怎么两天见底",
       "url": "https://aisubmart.com/post-chatgpt-ultrafast-8x-burn-rate",
       "summary": "Ultrafast 按标准模式 8 倍扣额度（积分路径 6 倍）。Pro 100 不含此模式，Pro 200 仅限 Codex 指定模型。"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Perplexity Max $200 拆账：10,000 Computer 积分，还是 $20 Pro 就够",
-      "url": "https://aisubmart.com/post-perplexity-max-computer-credits",
-      "summary": "Perplexity Max 月费 $200，核心是 10,000 Computer 积分（约 $100）。不跑代理，买 $20 Pro 更划算。"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Cursor 砍掉 $20 Pro 换新四档：为什么选了 $30 还要另付 API 账单",
-      "url": "https://aisubmart.com/post-cursor-four-tier-pricing-api-bill",
-      "summary": "Cursor 取消 $20 Pro，改推 $8/$30/$100/$200 四档。原生池只包主力模型，第三方模型另按 API 计费。"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Claude 弹出 KYC 身份或门户认证卡住了？韩国 KCB 双通道自助过验方案",
-      "url": "https://aisubmart.com/post-claude-kyc-verification-solution",
-      "summary": "Claude 弹出身份验证或门户验证，可用韩国 KCB Phone 双通道自助提链解决，一般 10 分钟内处理。附 5 步操作与 IP 避坑。"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "规划器挑 Claude，执行器挑 Gemini，免费档没这个开关",
-      "url": "https://aisubmart.com/post-antigravity-orchestrator-paid-only",
-      "summary": "11 月 30 日 Antigravity 把规划和执行拆成两个模型，付费档能分别指定；同一天免费档被砍到只剩一个 Hydrogen。"
     }
   ],
   "en": [
+    {
+      "date": "2026-12-05",
+      "title": "SheerID student verification bots in 2026: clawback risks, real student deals, and safer options",
+      "url": "https://aisubmart.com/en/post-sheerid-student-bot-risks-guide",
+      "summary": "Why Telegram SheerID student verification bots trigger batch clawbacks in 2026, which AI student discounts exist, and safer low-cost alternatives."
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Google AI refund and cancel guide: web, Google Play, and Apple steps",
+      "url": "https://aisubmart.com/en/post-google-ai-refund-cancel-guide",
+      "summary": "How to cancel Google AI Pro or Ultra auto-renewal and request a refund across Google One web, Google Play, and Apple App Store without losing Drive files."
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Gemini Pro vs Jio ready accounts: pricing, clawback risks, and 4 delivery checks",
+      "url": "https://aisubmart.com/en/post-gemini-pro-jio-ready-account-guide",
+      "summary": "How Jio-promo Gemini Pro ready accounts differ from standard Google AI Pro accounts: clawback risk, 5 TB storage, and 4 delivery checks."
+    },
+    {
+      "date": "2026-12-05",
+      "title": "2026 year-end and Christmas AI subscription deals: real savings math and renewal traps",
+      "url": "https://aisubmart.com/en/post-ai-year-end-christmas-deals-2026",
+      "summary": "Do ChatGPT, Claude, Google AI, Cursor, or Perplexity run Christmas 2026 deals? Real annual savings math and renewal rules before you lock in."
+    },
     {
       "date": "2026-12-04",
       "title": "Google Antigravity opened to Hong Kong and Macau on Dec 3: Gemini 4 works directly, Claude stays restricted",
@@ -100,30 +124,6 @@
       "title": "Stuck on Claude KYC or Verification Portal? Self-serve KCB Phone walkthrough",
       "url": "https://aisubmart.com/en/post-claude-kyc-verification-solution",
       "summary": "Hit Claude Persona KYC or Verification Portal? Use our self-serve Korea KCB Phone link submission, handled in ~10 minutes during service hours."
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Perplexity Max at $200: what 10,000 Computer credits actually buy",
-      "url": "https://aisubmart.com/en/post-perplexity-max-computer-credits",
-      "summary": "Perplexity Max costs $200/month with 10,000 Computer credits (~$100 value) and Model Council. Without heavy agents, $20 Pro or $10 Education Pro wins."
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Cursor replaced $20 Pro with four tiers, and third-party models bill extra",
-      "url": "https://aisubmart.com/en/post-cursor-four-tier-pricing-api-bill",
-      "summary": "Cursor dropped $20 Pro for Plus ($8), Premium ($30), Super ($100), and Ultra ($200). Native pools cover core models; third-party models can bill extra."
-    },
-    {
-      "date": "2026-12-02",
-      "title": "ChatGPT Ultrafast burns 8x quota: how Pro 200 and 500 run dry",
-      "url": "https://aisubmart.com/en/post-chatgpt-ultrafast-8x-burn-rate",
-      "summary": "ChatGPT Ultrafast speeds up output at 8x standard quota burn (6x on credit paths). Pro 100 excludes it; Pro 200 unlocks select Codex runs."
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Your Gmail connector has until February to change lanes",
-      "url": "https://aisubmart.com/en/post-workspace-mcp-agent-gateway",
-      "summary": "Google made eight Workspace MCP servers generally available on Nov 24. From February 2027, agents that skip them get free-tier quota only."
     }
   ]
 }

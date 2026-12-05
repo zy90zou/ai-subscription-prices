@@ -2,9 +2,9 @@
 
 **简体中文** | [English](./README.en.md) · [机器可读数据 `prices.json`](./prices.json) · [变动日志 `CHANGELOG.md`](./CHANGELOG.md)
 
-> 长期追踪 **ChatGPT（Plus / Pro 100 / 200 / 500）**、**Claude（Pro / Max / Ultra）**、**Gemini（AI Plus / Pro / Ultra）**、**Cursor**、**GitHub Copilot**、**Perplexity**、**Runway / 可灵 / Midjourney**、**Windsurf / Devin / Replit** 等主流 AI 会员的官方定价、隐藏扣率与额度变动。
+> 长期追踪 **ChatGPT（Plus / Pro 100 / 200 / 500）**、**Claude（Pro / Max / Ultra）**、**Google AI / Gemini / 反重力（Antigravity）**、**Grok / SuperGrok（The X Subscription）**、**Cursor**、**GitHub Copilot**、**Perplexity**、**Runway / 可灵 / Midjourney**、**Windsurf / Devin / Replit** 等主流 AI 会员的官方定价、隐藏扣率、退订退款与额度变动。
 >
-> - **最新核对日期**：2026-12-04
+> - **最新核对日期**：2026-12-05
 > - **完整实测文章（中英双语 100+ 篇）**：[AI订阅指南（aisubmart.com）](https://aisubmart.com/)
 > - **每日实时价目表（代充 / 独享成品号）**：[查看今日价目表](https://aisubmart.com/price)
 > - **Claude 弹 KYC / 门户验证自助解决**：[查看韩国 KCB 过验方案](https://aisubmart.com/post-claude-kyc-verification-solution)
@@ -23,8 +23,9 @@
 | **Anthropic** | Claude Max | $100 / 无 | 5x Pro 用量 + $100 API 积分 | [Max vs Pro](https://aisubmart.com/post-max-vs-pro-hundred) |
 | **Anthropic** | Claude Ultra | $200 / 无 | 10x 周总量 + $200 API 积分；自动验证账号取消 5h 窗 | [Ultra 改名拆解](https://aisubmart.com/post-claude-ultra-renamed) |
 | **Google** | AI Plus | $4.99 / 无 | 2x 免费额度；已移除 Pro 模型 | [Plus 降级实测](https://aisubmart.com/post-google-ai-plus-downgrade) |
-| **Google** | AI Pro | $19.99 / $199.99 | 4x 额度、5 TB 存储、IDE 内可用 Gemini 4 Argon | [Google 四档对照](https://aisubmart.com/post-google-ai-plans-guide) |
-| **Google** | AI Ultra | $99.99–$199.99 | 5x–20x Pro 额度；含 YouTube Premium 家庭组权益 | [Ultra 家庭组实测](https://aisubmart.com/post-ai-ultra-youtube-premium-family) |
+| **Google** | AI Pro（含反重力港澳） | $19.99 / $199.99（港币 ~HK$158） | 4x 额度、5 TB 存储、港澳直连反重力解锁 Gemini 4 Neon/Carbon | [Google 四档](https://aisubmart.com/post-google-ai-plans-guide) · [港澳实测](https://aisubmart.com/post-gemini-claude-hong-kong-macau-availability) |
+| **Google** | AI Ultra | $99.99–$199.99（港币 ~HK$799） | 5x–20x Pro 额度；含 YouTube Premium 家庭组权益 | [Ultra 家庭组实测](https://aisubmart.com/post-ai-ultra-youtube-premium-family) |
+| **xAI (Grok)** | The X Subscription（原 SuperGrok） | $8 / $30 / $100 / $200（年付省 16.7%） | Grok + Cursor + X 合并共池（1x / 4x / 15x / 50x） | [2026 Grok 五档拆账](https://aisubmart.com/post-grok-subscription-guide) |
 | **Cursor** | Plus / Premium | $8 / $30（年付 $80 / $300） | 旧 $20 Pro 已取消；Premium 为 4x + 云端 Agent / Bugbot | [新四档与 API 账单](https://aisubmart.com/post-cursor-four-tier-pricing-api-bill) |
 | **Cursor** | Super / Ultra | $100 / $200 | 15x / 50x 原生池；**第三方模型可能另按 API 扣费** | [新四档与 API 账单](https://aisubmart.com/post-cursor-four-tier-pricing-api-bill) |
 | **GitHub** | Copilot Pro / Pro+ / Max | $10 / $39 / $100 | 改按 AI Credits（1 分=$0.01）：1,500 / 7,000 / 20,000 分；补全无限 | [Copilot 积分拆账](https://aisubmart.com/post-github-copilot-ai-credits-shift) |
@@ -50,31 +51,46 @@
 ## 三、最新实测与变动文章（每日自动同步）
 
 <!-- AUTO-LATEST-ZH:START -->
+- `2026-12-05` · [SheerID 学生认证机器人靠谱吗：批量封号风险、2026 正规学生优惠与平价替代](https://aisubmart.com/post-sheerid-student-bot-risks-guide)
+- `2026-12-05` · [Google AI 退款与取消自动续费实操：官网、Play 与苹果三条渠道对照](https://aisubmart.com/post-google-ai-refund-cancel-guide)
+- `2026-12-05` · [Gemini Pro 成品号与 Jio 成品号怎么选：低价来源、回收风险与 4 项验号步骤](https://aisubmart.com/post-gemini-pro-jio-ready-account-guide)
+- `2026-12-05` · [2026 年终与圣诞 AI 会员有折扣吗：6 家主流平台真实省钱账与续费避坑](https://aisubmart.com/post-ai-year-end-christmas-deals-2026)
 - `2026-12-04` · [12 月 3 日谷歌反重力（Antigravity）正式开放港澳：Gemini 4 可直连，Claude 仍受限](https://aisubmart.com/post-gemini-claude-hong-kong-macau-availability)
 - `2026-12-03` · [¥60 买 ChatGPT Plus 成品号靠谱吗？到手必做的 3 件事和质保边界](https://aisubmart.com/post-budget-chatgpt-plus-ready-account-guide)
 - `2026-12-03` · [Windsurf、Devin、Replit Agent 三套计费账：写代码的钱怎么花最稳](https://aisubmart.com/post-windsurf-devin-replit-agent-pricing)
 - `2026-12-03` · [Sora 停服、Runway 取消无限档：AI 视频订阅的钱现在该给谁](https://aisubmart.com/post-runway-kling-midjourney-video-math)
 - `2026-12-03` · [GitHub Copilot 砍掉高级请求次数改按积分扣：Pro $10 到 Max $100 怎么选](https://aisubmart.com/post-github-copilot-ai-credits-shift)
 - `2026-12-02` · [开一次 Ultrafast 扣 8 倍额度：Pro 200 和 Pro 500 怎么两天见底](https://aisubmart.com/post-chatgpt-ultrafast-8x-burn-rate)
-- `2026-12-02` · [Perplexity Max $200 拆账：10,000 Computer 积分，还是 $20 Pro 就够](https://aisubmart.com/post-perplexity-max-computer-credits)
-- `2026-12-02` · [Cursor 砍掉 $20 Pro 换新四档：为什么选了 $30 还要另付 API 账单](https://aisubmart.com/post-cursor-four-tier-pricing-api-bill)
-- `2026-12-02` · [Claude 弹出 KYC 身份或门户认证卡住了？韩国 KCB 双通道自助过验方案](https://aisubmart.com/post-claude-kyc-verification-solution)
-- `2026-11-30` · [规划器挑 Claude，执行器挑 Gemini，免费档没这个开关](https://aisubmart.com/post-antigravity-orchestrator-paid-only)
 <!-- AUTO-LATEST-ZH:END -->
 
 > 以上列表由 GitHub Actions 每日自动同步自 [aisubmart.com/feed.xml](https://aisubmart.com/feed.xml)，机器可读版见 [`latest-posts.json`](./latest-posts.json)。
 
 ---
 
-## 四、国内用户开通与避坑入口
+## 四、常见问题（FAQ：成品号、退款、学生认证与港澳可用性）
+
+- **Gemini Pro 成品号和 Jio 成品号有什么区别？**  
+  Jio 成品号来自印度运营商促销通道，价格最低但易触发回收或印度手机二次验证，只适合短期测试、不要往 5 TB 云盘存私人文件；长期使用优先自有号代充或正规独享号（[完整避坑与 4 项验号步骤](https://aisubmart.com/post-gemini-pro-jio-ready-account-guide)）。
+- **Google AI / ChatGPT / Claude 自动续费扣错费怎么退款？**  
+  取消自动续费不会自动退款，必须回到原收款渠道（官网、Google Play 或 Apple App Store）在 48 小时内单独申请退款；Google AI 退订前记得先查 `one.google.com/storage` 防止超过 15 GB 导致 Gmail 停收（[Google AI 退款实操](https://aisubmart.com/post-google-ai-refund-cancel-guide) · [通用退订路径](https://aisubmart.com/post-cancel-subscription-right)）。
+- **Telegram 上的 SheerID 学生认证机器人靠谱吗？**  
+  不靠谱。2026 年 SheerID 批量模板复审通常在 2–6 周内撤销优惠并连坐主号；在校生自己传学信网英文报告 5 分钟可免费过验（Perplexity Education Pro $10/月、Figma Education 免费），非学生建议走官方年付或独享月卡（[风险拆解与 4 大正规学生优惠](https://aisubmart.com/post-sheerid-student-bot-risks-guide)）。
+- **2026 年底圣诞/元旦主流 AI 会员有大促折扣吗？**  
+  ChatGPT Plus、Claude、Cursor 基本没有圣诞五折，全年最稳的省钱方式是常用工具走官方年付省 16.7%（第 10 个月回本），低频工具按需开月付（[6 家平台年底真实省钱账](https://aisubmart.com/post-ai-year-end-christmas-deals-2026)）。
+- **港澳地区能直接用 Gemini、谷歌反重力（Antigravity）和 Claude 吗？**  
+  2026 年 12 月 3 日起谷歌反重力正式开放港澳免代理直连（港币 Plus ~HK$38 / Pro ~HK$158 / Ultra ~HK$799），但 AI Studio 公开 API 与 Anthropic 全线（Claude.ai / Claude Code / 反重力内 Claude）仍限制港澳（[港澳权限全表](https://aisubmart.com/post-gemini-claude-hong-kong-macau-availability)）。
+
+---
+
+## 五、国内用户开通与避坑入口
 
 - **不想自己折腾外币卡？先看账再下单**：[直充、代充、成品号与合租对比](https://aisubmart.com/post-account-vs-topup-vs-direct)
-- **ChatGPT Plus 绑卡被拒排查**：[6 步逐项排查清单](https://aisubmart.com/post-chatgpt-plus-payment-declined)
+- **ChatGPT Plus 绑卡被拒 / 支付失败排查**：[6 步逐项排查清单](https://aisubmart.com/post-chatgpt-plus-payment-declined)
 - **三大会员怎么选不花冤枉钱**：[ChatGPT Plus vs Claude Pro vs Gemini](https://aisubmart.com/post-ai-membership-comparison)
 - **今日实时价目表（自有账号代充 / 独享成品号）**：[https://aisubmart.com/price](https://aisubmart.com/price)
 
 ---
 
-## 五、纠错与更新
+## 六、纠错与更新
 
 所有价格与规则均对照各厂商官方定价页与帮助中心核对。如发现官方最新调价或额度变动，欢迎直接提 Issue / PR。

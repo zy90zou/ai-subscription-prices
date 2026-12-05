@@ -2,9 +2,9 @@
 
 [简体中文](./README.md) | **English** · [`prices.json`](./prices.json) · [`CHANGELOG.md`](./CHANGELOG.md)
 
-An open, source-checked tracker of consumer AI subscription tiers, hidden usage multipliers, and billing policy changes across **OpenAI (ChatGPT)**, **Anthropic (Claude)**, **Google (Gemini)**, **Cursor**, **GitHub Copilot**, **Perplexity**, **Runway / Kling / Midjourney**, and **Windsurf / Devin / Replit Agent**.
+An open, source-checked tracker of consumer AI subscription tiers, hidden usage multipliers, refund rules, and billing policy changes across **OpenAI (ChatGPT)**, **Anthropic (Claude)**, **Google (Gemini & Antigravity)**, **xAI (Grok / SuperGrok)**, **Cursor**, **GitHub Copilot**, **Perplexity**, **Runway / Kling / Midjourney**, and **Windsurf / Devin / Replit Agent**.
 
-- **Last verified:** 2026-12-04
+- **Last verified:** 2026-12-05
 - **Full bilingual field notes (100+ essays):** [aisubmart.com/en/](https://aisubmart.com/en/) · [中文站](https://aisubmart.com/)
 - **Live price list:** [aisubmart.com/en/price](https://aisubmart.com/en/price)
 
@@ -23,7 +23,8 @@ An open, source-checked tracker of consumer AI subscription tiers, hidden usage 
 | **Anthropic** | Claude Pro | $20 / $200 | 1x baseline (5h + weekly); Claude Code included | [Claude Pro](https://aisubmart.com/en/post-claude-pro-guide) |
 | **Anthropic** | Claude Max | $100 / — | 5x Pro usage + $100 API credits | [Max vs Pro](https://aisubmart.com/en/post-max-vs-pro-hundred) |
 | **Anthropic** | Claude Ultra | $200 / — | 10x weekly Pro + $200 API credits; 5h cap lifted for verified accounts | [Ultra rename](https://aisubmart.com/en/post-claude-ultra-renamed) |
-| **Google** | AI Plus / Pro / Ultra | $4.99 / $19.99 / $199.99 | 2x / 4x / 5x–20x limits; Pro adds 5 TB & Argon in IDE | [Google 4 plans](https://aisubmart.com/en/post-google-ai-plans-guide) |
+| **Google** | AI Plus / Pro / Ultra (HK Antigravity) | $4.99 / $19.99 / $199.99 (~HK$38/158/799) | 2x / 4x / 5x–20x limits; Pro adds 5 TB & Gemini 4 Neon/Carbon in IDE | [Google 4 plans](https://aisubmart.com/en/post-google-ai-plans-guide) · [HK/Macau](https://aisubmart.com/en/post-gemini-claude-hong-kong-macau-availability) |
+| **xAI (Grok)** | The X Subscription (ex-SuperGrok) | $8 / $30 / $100 / $200 (16.7% off yr) | Unified Grok + Cursor + X pool (1x / 4x / 15x / 50x) | [2026 Grok pricing](https://aisubmart.com/en/post-grok-subscription-guide) |
 | **Cursor** | Plus / Premium / Super / Ultra | $8 / $30 / $100 / $200 | $20 Pro retired; **third-party models may bill API rates** | [Four tiers](https://aisubmart.com/en/post-cursor-four-tier-pricing-api-bill) |
 | **GitHub** | Copilot Pro / Pro+ / Max | $10 / $39 / $100 | Token-based AI Credits ($0.01/credit): 1,500 / 7,000 / 20,000; inline unlimited | [AI Credits](https://aisubmart.com/en/post-github-copilot-ai-credits-shift) |
 | **Perplexity** | Education / Pro / Max | $10 / $20 / $200 | Max bundles 10,000 Computer credits (~$100) + Model Council | [Max $200 math](https://aisubmart.com/en/post-perplexity-max-computer-credits) |
@@ -45,16 +46,25 @@ An open, source-checked tracker of consumer AI subscription tiers, hidden usage 
 ## 3. Latest Field Notes (Auto-Synced Daily)
 
 <!-- AUTO-LATEST-EN:START -->
+- `2026-12-05` · [SheerID student verification bots in 2026: clawback risks, real student deals, and safer options](https://aisubmart.com/en/post-sheerid-student-bot-risks-guide)
+- `2026-12-05` · [Google AI refund and cancel guide: web, Google Play, and Apple steps](https://aisubmart.com/en/post-google-ai-refund-cancel-guide)
+- `2026-12-05` · [Gemini Pro vs Jio ready accounts: pricing, clawback risks, and 4 delivery checks](https://aisubmart.com/en/post-gemini-pro-jio-ready-account-guide)
+- `2026-12-05` · [2026 year-end and Christmas AI subscription deals: real savings math and renewal traps](https://aisubmart.com/en/post-ai-year-end-christmas-deals-2026)
 - `2026-12-04` · [Google Antigravity opened to Hong Kong and Macau on Dec 3: Gemini 4 works directly, Claude stays restricted](https://aisubmart.com/en/post-gemini-claude-hong-kong-macau-availability)
 - `2026-12-03` · [Windsurf, Devin, and Replit Agent: three billing models compared](https://aisubmart.com/en/post-windsurf-devin-replit-agent-pricing)
 - `2026-12-03` · [GitHub Copilot replaced premium requests with AI Credits: $10 Pro to $100 Max](https://aisubmart.com/en/post-github-copilot-ai-credits-shift)
 - `2026-12-03` · [Can you trust a $8-$9 ChatGPT Plus ready account? 3 setup checks and warranty terms](https://aisubmart.com/en/post-budget-chatgpt-plus-ready-account-guide)
 - `2026-12-03` · [After Sora shut down and Runway dropped Unlimited: comparing AI video plans](https://aisubmart.com/en/post-runway-kling-midjourney-video-math)
 - `2026-12-02` · [Stuck on Claude KYC or Verification Portal? Self-serve KCB Phone walkthrough](https://aisubmart.com/en/post-claude-kyc-verification-solution)
-- `2026-12-02` · [Perplexity Max at $200: what 10,000 Computer credits actually buy](https://aisubmart.com/en/post-perplexity-max-computer-credits)
-- `2026-12-02` · [Cursor replaced $20 Pro with four tiers, and third-party models bill extra](https://aisubmart.com/en/post-cursor-four-tier-pricing-api-bill)
-- `2026-12-02` · [ChatGPT Ultrafast burns 8x quota: how Pro 200 and 500 run dry](https://aisubmart.com/en/post-chatgpt-ultrafast-8x-burn-rate)
-- `2026-11-30` · [Your Gmail connector has until February to change lanes](https://aisubmart.com/en/post-workspace-mcp-agent-gateway)
 <!-- AUTO-LATEST-EN:END -->
 
 > Auto-synced daily via GitHub Actions from [aisubmart.com/en/feed.xml](https://aisubmart.com/en/feed.xml). Machine-readable feed: [`latest-posts.json`](./latest-posts.json).
+
+---
+
+## 4. Quick FAQ (Refunds, Student Discounts, HK/Macau & Year-End Deals)
+
+- **How do I cancel and refund Google AI Pro or Ultra?** Cancel and file a separate refund request within 48 hours through whichever store billed you (Google One web, Google Play, or Apple App Store), and check Drive storage before dropping back to 15 GB ([full guide](https://aisubmart.com/en/post-google-ai-refund-cancel-guide)).
+- **Are Telegram SheerID student verification bots safe?** No — batch template sweeps typically revoke discounts in 2–6 weeks and risk suspending your main Google or Figma account. Enrolled students should verify directly for Perplexity Education Pro ($10/mo), Figma Education, or GitHub Student Pack ([details](https://aisubmart.com/en/post-sheerid-student-bot-risks-guide)).
+- **What is the difference between standard Gemini Pro and Jio promo ready accounts?** Jio promo accounts come from Indian carrier trials with much higher clawback and SMS verification risk; never store personal backups on their 5 TB Drive ([4 delivery checks](https://aisubmart.com/en/post-gemini-pro-jio-ready-account-guide)).
+- **Are there Christmas / year-end 2026 AI subscription deals?** Flagship vendors rarely run 50% holiday cuts; standing 16.7% annual tiers (10-month break-even) are the reliable savings ([6-vendor breakdown](https://aisubmart.com/en/post-ai-year-end-christmas-deals-2026)).
