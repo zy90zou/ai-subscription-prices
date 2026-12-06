@@ -46,6 +46,9 @@ An open, source-checked tracker of consumer AI subscription tiers, hidden usage 
 ## 3. Latest Field Notes (Auto-Synced Daily)
 
 <!-- AUTO-LATEST-EN:START -->
+- `2026-12-06` · [Claude Pro and Max: why Apple iOS top-ups survive longer than web cards and ready accounts](https://aisubmart.com/en/post-claude-ios-topup-vs-ready-account)
+- `2026-12-06` · [After WildCard and OneKey shut down: 3 working ways to pay for ChatGPT Plus, Claude Pro, and Cursor in 2026](https://aisubmart.com/en/post-wildcard-shutdown-ai-payment-alternatives)
+- `2026-12-06` · [2026 AI account buying guide: picking between ChatGPT, Claude, Gemini, and Cursor by budget](https://aisubmart.com/en/post-buy-ai-account-budget-guide-2026)
 - `2026-12-05` · [SheerID student verification bots in 2026: clawback risks, real student deals, and safer options](https://aisubmart.com/en/post-sheerid-student-bot-risks-guide)
 - `2026-12-05` · [Google AI refund and cancel guide: web, Google Play, and Apple steps](https://aisubmart.com/en/post-google-ai-refund-cancel-guide)
 - `2026-12-05` · [Gemini Pro vs Jio ready accounts: pricing, clawback risks, and 4 delivery checks](https://aisubmart.com/en/post-gemini-pro-jio-ready-account-guide)
@@ -53,9 +56,6 @@ An open, source-checked tracker of consumer AI subscription tiers, hidden usage 
 - `2026-12-04` · [Google Antigravity opened to Hong Kong and Macau on Dec 3: Gemini 4 works directly, Claude stays restricted](https://aisubmart.com/en/post-gemini-claude-hong-kong-macau-availability)
 - `2026-12-03` · [Windsurf, Devin, and Replit Agent: three billing models compared](https://aisubmart.com/en/post-windsurf-devin-replit-agent-pricing)
 - `2026-12-03` · [GitHub Copilot replaced premium requests with AI Credits: $10 Pro to $100 Max](https://aisubmart.com/en/post-github-copilot-ai-credits-shift)
-- `2026-12-03` · [Can you trust a $8-$9 ChatGPT Plus ready account? 3 setup checks and warranty terms](https://aisubmart.com/en/post-budget-chatgpt-plus-ready-account-guide)
-- `2026-12-03` · [After Sora shut down and Runway dropped Unlimited: comparing AI video plans](https://aisubmart.com/en/post-runway-kling-midjourney-video-math)
-- `2026-12-02` · [Stuck on Claude KYC or Verification Portal? Self-serve KCB Phone walkthrough](https://aisubmart.com/en/post-claude-kyc-verification-solution)
 <!-- AUTO-LATEST-EN:END -->
 
 > Auto-synced daily via GitHub Actions from [aisubmart.com/en/feed.xml](https://aisubmart.com/en/feed.xml). Machine-readable feed: [`latest-posts.json`](./latest-posts.json).

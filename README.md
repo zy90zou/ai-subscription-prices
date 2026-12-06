@@ -51,6 +51,9 @@
 ## 三、最新实测与变动文章（每日自动同步）
 
 <!-- AUTO-LATEST-ZH:START -->
+- `2026-12-06` · [WildCard、OneKey 虚拟卡停运后，2026 国内怎么买 ChatGPT Plus、Claude Pro 和 Cursor](https://aisubmart.com/post-wildcard-shutdown-ai-payment-alternatives)
+- `2026-12-06` · [Claude Pro 与 Claude Max 怎么买最稳：iOS 渠道官方直充 vs 成品号风控实测](https://aisubmart.com/post-claude-ios-topup-vs-ready-account)
+- `2026-12-06` · [2026 买 AI 账号怎么选不踩坑：按三档预算配齐 ChatGPT、Claude、Gemini 与 Cursor](https://aisubmart.com/post-buy-ai-account-budget-guide-2026)
 - `2026-12-05` · [SheerID 学生认证机器人靠谱吗：批量封号风险、2026 正规学生优惠与平价替代](https://aisubmart.com/post-sheerid-student-bot-risks-guide)
 - `2026-12-05` · [Google AI 退款与取消自动续费实操：官网、Play 与苹果三条渠道对照](https://aisubmart.com/post-google-ai-refund-cancel-guide)
 - `2026-12-05` · [Gemini Pro 成品号与 Jio 成品号怎么选：低价来源、回收风险与 4 项验号步骤](https://aisubmart.com/post-gemini-pro-jio-ready-account-guide)
@@ -58,9 +61,6 @@
 - `2026-12-04` · [12 月 3 日谷歌反重力（Antigravity）正式开放港澳：Gemini 4 可直连，Claude 仍受限](https://aisubmart.com/post-gemini-claude-hong-kong-macau-availability)
 - `2026-12-03` · [¥60 买 ChatGPT Plus 成品号靠谱吗？到手必做的 3 件事和质保边界](https://aisubmart.com/post-budget-chatgpt-plus-ready-account-guide)
 - `2026-12-03` · [Windsurf、Devin、Replit Agent 三套计费账：写代码的钱怎么花最稳](https://aisubmart.com/post-windsurf-devin-replit-agent-pricing)
-- `2026-12-03` · [Sora 停服、Runway 取消无限档：AI 视频订阅的钱现在该给谁](https://aisubmart.com/post-runway-kling-midjourney-video-math)
-- `2026-12-03` · [GitHub Copilot 砍掉高级请求次数改按积分扣：Pro $10 到 Max $100 怎么选](https://aisubmart.com/post-github-copilot-ai-credits-shift)
-- `2026-12-02` · [开一次 Ultrafast 扣 8 倍额度：Pro 200 和 Pro 500 怎么两天见底](https://aisubmart.com/post-chatgpt-ultrafast-8x-burn-rate)
 <!-- AUTO-LATEST-ZH:END -->
 
 > 以上列表由 GitHub Actions 每日自动同步自 [aisubmart.com/feed.xml](https://aisubmart.com/feed.xml)，机器可读版见 [`latest-posts.json`](./latest-posts.json)。

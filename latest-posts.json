@@ -1,8 +1,26 @@
 {
-  "latest_post_date": "2026-12-05",
+  "latest_post_date": "2026-12-06",
   "source_zh": "https://aisubmart.com/feed.xml",
   "source_en": "https://aisubmart.com/en/feed.xml",
   "zh": [
+    {
+      "date": "2026-12-06",
+      "title": "WildCard、OneKey 虚拟卡停运后，2026 国内怎么买 ChatGPT Plus、Claude Pro 和 Cursor",
+      "url": "https://aisubmart.com/post-wildcard-shutdown-ai-payment-alternatives",
+      "summary": "WildCard、OneKey 停运后，2026 国内怎么开通 ChatGPT Plus、Claude 与 Cursor？对比礼品卡、直充与成品号。"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Claude Pro 与 Claude Max 怎么买最稳：iOS 渠道官方直充 vs 成品号风控实测",
+      "url": "https://aisubmart.com/post-claude-ios-topup-vs-ready-account",
+      "summary": "买 Claude Pro 或 Max 怕被封号？拆解网页绑卡、低价成品号与 iOS 渠道官方直充的风控差异，附防弹 KYC 的 4 条使用底线。"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "2026 买 AI 账号怎么选不踩坑：按三档预算配齐 ChatGPT、Claude、Gemini 与 Cursor",
+      "url": "https://aisubmart.com/post-buy-ai-account-budget-guide-2026",
+      "summary": "2026 买 AI 账号选哪家？按轻量、主力、编程三档预算，一次对比 ChatGPT、Claude、Gemini Pro 与 Grok+Cursor。"
+    },
     {
       "date": "2026-12-05",
       "title": "SheerID 学生认证机器人靠谱吗：批量封号风险、2026 正规学生优惠与平价替代",
@@ -44,27 +62,27 @@
       "title": "Windsurf、Devin、Replit Agent 三套计费账：写代码的钱怎么花最稳",
       "url": "https://aisubmart.com/post-windsurf-devin-replit-agent-pricing",
       "summary": "Windsurf 改日/周配额，Devin 走 ACU 超额计费，Replit Agent 把月费折成等额积分。一篇算清三家编程代理怎么选。"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Sora 停服、Runway 取消无限档：AI 视频订阅的钱现在该给谁",
-      "url": "https://aisubmart.com/post-runway-kling-midjourney-video-math",
-      "summary": "Sora 消费端与 API 停服，Runway 下架无限档改推 $95 Max。横评 Runway、可灵与 Midjourney 配额。"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "GitHub Copilot 砍掉高级请求次数改按积分扣：Pro $10 到 Max $100 怎么选",
-      "url": "https://aisubmart.com/post-github-copilot-ai-credits-shift",
-      "summary": "GitHub Copilot 改按 AI Credits（1 分 = $0.01）扣费。Pro $10 给 1,500 分，行内补全仍无限。"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "开一次 Ultrafast 扣 8 倍额度：Pro 200 和 Pro 500 怎么两天见底",
-      "url": "https://aisubmart.com/post-chatgpt-ultrafast-8x-burn-rate",
-      "summary": "Ultrafast 按标准模式 8 倍扣额度（积分路径 6 倍）。Pro 100 不含此模式，Pro 200 仅限 Codex 指定模型。"
     }
   ],
   "en": [
+    {
+      "date": "2026-12-06",
+      "title": "Claude Pro and Max: why Apple iOS top-ups survive longer than web cards and ready accounts",
+      "url": "https://aisubmart.com/en/post-claude-ios-topup-vs-ready-account",
+      "summary": "Comparing web card checkout, ready accounts, and Apple iOS billing for Claude Pro ($20) and Max ($100): why iOS triggers fewer bans plus 4 account rules."
+    },
+    {
+      "date": "2026-12-06",
+      "title": "After WildCard and OneKey shut down: 3 working ways to pay for ChatGPT Plus, Claude Pro, and Cursor in 2026",
+      "url": "https://aisubmart.com/en/post-wildcard-shutdown-ai-payment-alternatives",
+      "summary": "After WildCard and OneKey shut down, compare 3 ways to pay for ChatGPT Plus, Claude Pro, and Cursor in 2026: gift cards, top-ups, and solo accounts."
+    },
+    {
+      "date": "2026-12-06",
+      "title": "2026 AI account buying guide: picking between ChatGPT, Claude, Gemini, and Cursor by budget",
+      "url": "https://aisubmart.com/en/post-buy-ai-account-budget-guide-2026",
+      "summary": "Which AI account to buy in 2026? Match light, daily, and coding budgets across ChatGPT Go/Plus, Gemini Pro, Claude Pro, and Grok+Cursor bundles."
+    },
     {
       "date": "2026-12-05",
       "title": "SheerID student verification bots in 2026: clawback risks, real student deals, and safer options",
@@ -106,24 +124,6 @@
       "title": "GitHub Copilot replaced premium requests with AI Credits: $10 Pro to $100 Max",
       "url": "https://aisubmart.com/en/post-github-copilot-ai-credits-shift",
       "summary": "GitHub Copilot moved from Premium Request Units to AI Credits ($0.01/credit). Pro ($10) includes 1,500 credits; inline completions stay unlimited."
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Can you trust a $8-$9 ChatGPT Plus ready account? 3 setup checks and warranty terms",
-      "url": "https://aisubmart.com/en/post-budget-chatgpt-plus-ready-account-guide",
-      "summary": "A ready-made ChatGPT Plus account around ¥60 (~$8.5) cuts list price in half. Check warranty scope, 1-minute 2FA swap, and recording rules first."
-    },
-    {
-      "date": "2026-12-03",
-      "title": "After Sora shut down and Runway dropped Unlimited: comparing AI video plans",
-      "url": "https://aisubmart.com/en/post-runway-kling-midjourney-video-math",
-      "summary": "OpenAI shut down Sora and Runway retired Unlimited for $95 Max. Compare Runway, Kling AI, and Midjourney renewal pricing, credits, and rollover rules."
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Stuck on Claude KYC or Verification Portal? Self-serve KCB Phone walkthrough",
-      "url": "https://aisubmart.com/en/post-claude-kyc-verification-solution",
-      "summary": "Hit Claude Persona KYC or Verification Portal? Use our self-serve Korea KCB Phone link submission, handled in ~10 minutes during service hours."
     }
   ]
 }

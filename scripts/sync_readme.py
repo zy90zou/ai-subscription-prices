@@ -19,7 +19,7 @@ FEEDS = {
     "en": "https://aisubmart.com/en/feed.xml",
 }
 MAX_ITEMS = 10
-USER_AGENT = "ai-subscription-prices-sync/1.0 (+https://github.com/Eric-zou9527/ai-subscription-prices)"
+USER_AGENT = "ai-subscription-prices-sync/1.0 (+https://github.com/zy90zou/ai-subscription-prices)"
 
 
 def fetch_feed(url: str, limit: int = MAX_ITEMS) -> list[dict[str, str]]:
