@@ -1,8 +1,32 @@
 {
-  "latest_post_date": "2026-12-06",
+  "latest_post_date": "2026-12-08",
   "source_zh": "https://aisubmart.com/feed.xml",
   "source_en": "https://aisubmart.com/en/feed.xml",
   "zh": [
+    {
+      "date": "2026-12-08",
+      "title": "谷歌反重力周活破 500 万并重置额度后：Gemini Ultra 5x 与 20x 能跑多少量、怎么避开 bug 号",
+      "url": "https://aisubmart.com/post-gemini-ultra-5x-20x-antigravity-quota-guide",
+      "summary": "谷歌反重力周活破 500 万并全员重置额度后，Gemini Ultra 5x 与 20x 到底够跑多少 Agent？附实付号与 bug 号辨别方法。"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "¥31 直充 ChatGPT Go 还是 ¥60 买 Plus 成品号：广告、GPT-6 推理与 Codex 权限拆账",
+      "url": "https://aisubmart.com/post-chatgpt-go-topup-vs-plus-ready-account",
+      "summary": "预算几十块，选 ¥31 直充 ChatGPT Go 还是 ¥60 独享 Plus 成品号？对比广告、GPT-6 推理与 Codex 权限。"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Grok、X 与 Cursor 三合一月卡怎么买：$8 Plus 够不够写代码，还是直接上 $30 Premium",
+      "url": "https://aisubmart.com/post-grok-x-cursor-bundle-tier-buying-guide",
+      "summary": "Grok、X 与 Cursor 三合一买 $8 Plus 还是 $30 Premium？拆解四档共池额度、Agent 门槛与账号绑定注意。"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "2026 AI 账号养号与防封实操手册：ChatGPT、Claude、Gemini 反重力与 Cursor 日常红线",
+      "url": "https://aisubmart.com/post-ai-account-anti-ban-care-guide",
+      "summary": "刚买的 ChatGPT、Claude、Gemini 反重力或 Cursor 账号怎么用不封号？汇总节点固定、改密时机、终端同区与并发红线。"
+    },
     {
       "date": "2026-12-06",
       "title": "WildCard、OneKey 虚拟卡停运后，2026 国内怎么买 ChatGPT Plus、Claude Pro 和 Cursor",
@@ -38,33 +62,33 @@
       "title": "Gemini Pro 成品号与 Jio 成品号怎么选：低价来源、回收风险与 4 项验号步骤",
       "url": "https://aisubmart.com/post-gemini-pro-jio-ready-account-guide",
       "summary": "Gemini Pro 成品号与 Jio 印度运营商成品号差在哪？对比回收风险、5 TB 空间归属与 4 项到手验号步骤，买前先算清稳不稳。"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "2026 年终与圣诞 AI 会员有折扣吗：6 家主流平台真实省钱账与续费避坑",
-      "url": "https://aisubmart.com/post-ai-year-end-christmas-deals-2026",
-      "summary": "2026 圣诞和年底，ChatGPT、Claude、Google AI、Cursor、Perplexity 有促销吗？算清年付真省多少与续费避坑。"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "12 月 3 日谷歌反重力（Antigravity）正式开放港澳：Gemini 4 可直连，Claude 仍受限",
-      "url": "https://aisubmart.com/post-gemini-claude-hong-kong-macau-availability",
-      "summary": "12 月 3 日谷歌反重力正式把香港、澳门列入支持地区，免 VPN 直连；但高阶 Gemini 4 要付港币 Pro，Claude 仍受限。"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "¥60 买 ChatGPT Plus 成品号靠谱吗？到手必做的 3 件事和质保边界",
-      "url": "https://aisubmart.com/post-budget-chatgpt-plus-ready-account-guide",
-      "summary": "官网 $20 的 Plus，¥60 成品号能省一半多。买前看清独享、28–30 天时长、1 分钟改 2FA 和全程质保怎么赔。"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Windsurf、Devin、Replit Agent 三套计费账：写代码的钱怎么花最稳",
-      "url": "https://aisubmart.com/post-windsurf-devin-replit-agent-pricing",
-      "summary": "Windsurf 改日/周配额，Devin 走 ACU 超额计费，Replit Agent 把月费折成等额积分。一篇算清三家编程代理怎么选。"
     }
   ],
   "en": [
+    {
+      "date": "2026-12-08",
+      "title": "Gemini Ultra 5x vs 20x in Google Antigravity: real quota math after the Dec 5 reset",
+      "url": "https://aisubmart.com/en/post-gemini-ultra-5x-20x-antigravity-quota-guide",
+      "summary": "After Google Antigravity's Dec 5 global quota reset, compare Pro, Ultra 5x ($99.99), and Ultra 20x ($199.99) limits and paid vs promo account risks."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "ChatGPT Go personal top-up vs a budget Plus ready account: ads, GPT-6 reasoning, and Codex compared",
+      "url": "https://aisubmart.com/en/post-chatgpt-go-topup-vs-plus-ready-account",
+      "summary": "Comparing an $8 ChatGPT Go personal top-up against a low-cost ChatGPT Plus solo account: ads, GPT-6 reasoning caps, Codex access, and chat ownership."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Buying the Grok + X + Cursor bundle: is $8 Plus enough for coding, or do you need $30 Premium?",
+      "url": "https://aisubmart.com/en/post-grok-x-cursor-bundle-tier-buying-guide",
+      "summary": "Should you buy the $8 Plus or $30 Premium Grok + X + Cursor bundle? Shared quota multipliers (1x to 50x), Cursor agent gates, and account linking."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "2026 AI account anti-ban and hygiene guide: daily rules for ChatGPT, Claude, Gemini Antigravity, and Cursor",
+      "url": "https://aisubmart.com/en/post-ai-account-anti-ban-care-guide",
+      "summary": "How to keep ChatGPT, Claude, Gemini Antigravity, and Cursor accounts from getting banned in 2026: IP rules, CLI routing, and 2FA timing."
+    },
     {
       "date": "2026-12-06",
       "title": "Claude Pro and Max: why Apple iOS top-ups survive longer than web cards and ready accounts",
@@ -100,30 +124,6 @@
       "title": "Gemini Pro vs Jio ready accounts: pricing, clawback risks, and 4 delivery checks",
       "url": "https://aisubmart.com/en/post-gemini-pro-jio-ready-account-guide",
       "summary": "How Jio-promo Gemini Pro ready accounts differ from standard Google AI Pro accounts: clawback risk, 5 TB storage, and 4 delivery checks."
-    },
-    {
-      "date": "2026-12-05",
-      "title": "2026 year-end and Christmas AI subscription deals: real savings math and renewal traps",
-      "url": "https://aisubmart.com/en/post-ai-year-end-christmas-deals-2026",
-      "summary": "Do ChatGPT, Claude, Google AI, Cursor, or Perplexity run Christmas 2026 deals? Real annual savings math and renewal rules before you lock in."
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Google Antigravity opened to Hong Kong and Macau on Dec 3: Gemini 4 works directly, Claude stays restricted",
-      "url": "https://aisubmart.com/en/post-gemini-claude-hong-kong-macau-availability",
-      "summary": "On Dec 3, Google added Hong Kong and Macau to Antigravity for direct VPN-free access. Neon/Carbon need AI Pro (~HK$158); Claude stays restricted."
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Windsurf, Devin, and Replit Agent: three billing models compared",
-      "url": "https://aisubmart.com/en/post-windsurf-devin-replit-agent-pricing",
-      "summary": "Windsurf uses daily/weekly quotas, Devin meters overages in ACUs, and Replit Agent converts fees into credits. Compare where $20 goes furthest."
-    },
-    {
-      "date": "2026-12-03",
-      "title": "GitHub Copilot replaced premium requests with AI Credits: $10 Pro to $100 Max",
-      "url": "https://aisubmart.com/en/post-github-copilot-ai-credits-shift",
-      "summary": "GitHub Copilot moved from Premium Request Units to AI Credits ($0.01/credit). Pro ($10) includes 1,500 credits; inline completions stay unlimited."
     }
   ]
 }
