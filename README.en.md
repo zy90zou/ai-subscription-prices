@@ -46,16 +46,16 @@ An open, source-checked tracker of consumer AI subscription tiers, hidden usage 
 ## 3. Latest Field Notes (Auto-Synced Daily)
 
 <!-- AUTO-LATEST-EN:START -->
+- `2026-12-09` · [How to pick an AI subscription reseller & dropshipping supplier in 2026: margins, models, and red flags](https://aisubmart.com/en/post-ai-subscription-reseller-agent-guide)
+- `2026-12-09` · [Claude Max 5x vs 20x in 2026: iOS direct top-up, quota multipliers, and heavy Claude Code math](https://aisubmart.com/en/post-claude-max-5x-20x-ios-topup-guide)
+- `2026-12-09` · [ChatGPT 5x, 20x, and 50x official top-ups compared: high-tier Pro quotas and Codex math](https://aisubmart.com/en/post-chatgpt-pro-5x-20x-50x-tier-guide)
+- `2026-12-09` · [Budgeting creative AI subscriptions in 2026: combining Canva, CapCut, Kling, and HeyGen](https://aisubmart.com/en/post-ai-creative-tools-bundle-guide)
 - `2026-12-08` · [Gemini Ultra 5x vs 20x in Google Antigravity: real quota math after the Dec 5 reset](https://aisubmart.com/en/post-gemini-ultra-5x-20x-antigravity-quota-guide)
 - `2026-12-08` · [ChatGPT Go personal top-up vs a budget Plus ready account: ads, GPT-6 reasoning, and Codex compared](https://aisubmart.com/en/post-chatgpt-go-topup-vs-plus-ready-account)
 - `2026-12-08` · [Buying the Grok + X + Cursor bundle: is $8 Plus enough for coding, or do you need $30 Premium?](https://aisubmart.com/en/post-grok-x-cursor-bundle-tier-buying-guide)
 - `2026-12-08` · [2026 AI account anti-ban and hygiene guide: daily rules for ChatGPT, Claude, Gemini Antigravity, and Cursor](https://aisubmart.com/en/post-ai-account-anti-ban-care-guide)
 - `2026-12-06` · [Claude Pro and Max: why Apple iOS top-ups survive longer than web cards and ready accounts](https://aisubmart.com/en/post-claude-ios-topup-vs-ready-account)
 - `2026-12-06` · [After WildCard and OneKey shut down: 3 working ways to pay for ChatGPT Plus, Claude Pro, and Cursor in 2026](https://aisubmart.com/en/post-wildcard-shutdown-ai-payment-alternatives)
-- `2026-12-06` · [2026 AI account buying guide: picking between ChatGPT, Claude, Gemini, and Cursor by budget](https://aisubmart.com/en/post-buy-ai-account-budget-guide-2026)
-- `2026-12-05` · [SheerID student verification bots in 2026: clawback risks, real student deals, and safer options](https://aisubmart.com/en/post-sheerid-student-bot-risks-guide)
-- `2026-12-05` · [Google AI refund and cancel guide: web, Google Play, and Apple steps](https://aisubmart.com/en/post-google-ai-refund-cancel-guide)
-- `2026-12-05` · [Gemini Pro vs Jio ready accounts: pricing, clawback risks, and 4 delivery checks](https://aisubmart.com/en/post-gemini-pro-jio-ready-account-guide)
 <!-- AUTO-LATEST-EN:END -->
 
 > Auto-synced daily via GitHub Actions from [aisubmart.com/en/feed.xml](https://aisubmart.com/en/feed.xml). Machine-readable feed: [`latest-posts.json`](./latest-posts.json).

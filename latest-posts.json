@@ -1,8 +1,32 @@
 {
-  "latest_post_date": "2026-12-08",
+  "latest_post_date": "2026-12-09",
   "source_zh": "https://aisubmart.com/feed.xml",
   "source_en": "https://aisubmart.com/en/feed.xml",
   "zh": [
+    {
+      "date": "2026-12-09",
+      "title": "设计剪辑与音视频 AI 会员怎么凑最省：Canva、CapCut、可灵与 HeyGen 组合账",
+      "url": "https://aisubmart.com/post-ai-creative-tools-bundle-guide",
+      "summary": "Canva、CapCut、可灵和 HeyGen 全按官方月付买齐要 ¥580/月？拆成「年卡底座 + 按需月卡」，实测把月均支出压到一半以下。"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Claude Max 5x 与 20x 怎么选：iOS 渠道直充、额度倍率与重度 Claude Code 成本账",
+      "url": "https://aisubmart.com/post-claude-max-5x-20x-ios-topup-guide",
+      "summary": "Claude Pro 跑 Claude Code 动不动触顶？对比 Max 5x 与 20x 额度倍率、iOS CDK 直充原理和每周触顶回本线。"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "ChatGPT 5x、20x 与 50x 官方直充怎么选：高配 Pro 档位与 Codex 额度实测账",
+      "url": "https://aisubmart.com/post-chatgpt-pro-5x-20x-50x-tier-guide",
+      "summary": "ChatGPT 5x/20x/50x 高配直充差在哪？算清 Plus 加 Codex 点数包与直接升 Pro 的分界线。"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "AI 会员代理与一件代发怎么选货源：2026 分销模式、利润空间与防踩坑清单",
+      "url": "https://aisubmart.com/post-ai-subscription-reseller-agent-guide",
+      "summary": "想做 ChatGPT、Claude、Gemini 等 AI 会员代理或一件代发怎么起步？对比囤货、代发与无痕分站，附上游验真清单。"
+    },
     {
       "date": "2026-12-08",
       "title": "谷歌反重力周活破 500 万并重置额度后：Gemini Ultra 5x 与 20x 能跑多少量、怎么避开 bug 号",
@@ -38,33 +62,33 @@
       "title": "Claude Pro 与 Claude Max 怎么买最稳：iOS 渠道官方直充 vs 成品号风控实测",
       "url": "https://aisubmart.com/post-claude-ios-topup-vs-ready-account",
       "summary": "买 Claude Pro 或 Max 怕被封号？拆解网页绑卡、低价成品号与 iOS 渠道官方直充的风控差异，附防弹 KYC 的 4 条使用底线。"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "2026 买 AI 账号怎么选不踩坑：按三档预算配齐 ChatGPT、Claude、Gemini 与 Cursor",
-      "url": "https://aisubmart.com/post-buy-ai-account-budget-guide-2026",
-      "summary": "2026 买 AI 账号选哪家？按轻量、主力、编程三档预算，一次对比 ChatGPT、Claude、Gemini Pro 与 Grok+Cursor。"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "SheerID 学生认证机器人靠谱吗：批量封号风险、2026 正规学生优惠与平价替代",
-      "url": "https://aisubmart.com/post-sheerid-student-bot-risks-guide",
-      "summary": "Telegram SheerID 学生认证机器人靠谱吗？拆解批量复审封号风险、2026 四大主流 AI 学生优惠与非学生合法低价替代方案。"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Google AI 退款与取消自动续费实操：官网、Play 与苹果三条渠道对照",
-      "url": "https://aisubmart.com/post-google-ai-refund-cancel-guide",
-      "summary": "Google AI Pro 或 Ultra 扣错费怎么退款？按官网、Google Play 与 Apple 三条渠道拆解退款窗口、取消续费与云盘备份。"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Gemini Pro 成品号与 Jio 成品号怎么选：低价来源、回收风险与 4 项验号步骤",
-      "url": "https://aisubmart.com/post-gemini-pro-jio-ready-account-guide",
-      "summary": "Gemini Pro 成品号与 Jio 印度运营商成品号差在哪？对比回收风险、5 TB 空间归属与 4 项到手验号步骤，买前先算清稳不稳。"
     }
   ],
   "en": [
+    {
+      "date": "2026-12-09",
+      "title": "How to pick an AI subscription reseller & dropshipping supplier in 2026: margins, models, and red flags",
+      "url": "https://aisubmart.com/en/post-ai-subscription-reseller-agent-guide",
+      "summary": "Comparing bulk stock, dropshipping, and white-label AI subscription reselling in 2026, plus 3 supplier checks and our open partner program."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Claude Max 5x vs 20x in 2026: iOS direct top-up, quota multipliers, and heavy Claude Code math",
+      "url": "https://aisubmart.com/en/post-claude-max-5x-20x-ios-topup-guide",
+      "summary": "Hitting Claude Pro limits in Claude Code? Compare Max 5x vs 20x multipliers, iOS CDK top-up advantages, and weekly cap breakeven math."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "ChatGPT 5x, 20x, and 50x official top-ups compared: high-tier Pro quotas and Codex math",
+      "url": "https://aisubmart.com/en/post-chatgpt-pro-5x-20x-50x-tier-guide",
+      "summary": "Comparing ChatGPT $100 (5x), $200 (20x), and $500 (50x) official recharges against Plus + Codex credit packs so you never overpay for idle capacity."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Budgeting creative AI subscriptions in 2026: combining Canva, CapCut, Kling, and HeyGen",
+      "url": "https://aisubmart.com/en/post-ai-creative-tools-bundle-guide",
+      "summary": "Paying retail for Canva, CapCut, Kling, and HeyGen adds up fast. Split steady layout tools from monthly video credits to cut waste in half."
+    },
     {
       "date": "2026-12-08",
       "title": "Gemini Ultra 5x vs 20x in Google Antigravity: real quota math after the Dec 5 reset",
@@ -100,30 +124,6 @@
       "title": "After WildCard and OneKey shut down: 3 working ways to pay for ChatGPT Plus, Claude Pro, and Cursor in 2026",
       "url": "https://aisubmart.com/en/post-wildcard-shutdown-ai-payment-alternatives",
       "summary": "After WildCard and OneKey shut down, compare 3 ways to pay for ChatGPT Plus, Claude Pro, and Cursor in 2026: gift cards, top-ups, and solo accounts."
-    },
-    {
-      "date": "2026-12-06",
-      "title": "2026 AI account buying guide: picking between ChatGPT, Claude, Gemini, and Cursor by budget",
-      "url": "https://aisubmart.com/en/post-buy-ai-account-budget-guide-2026",
-      "summary": "Which AI account to buy in 2026? Match light, daily, and coding budgets across ChatGPT Go/Plus, Gemini Pro, Claude Pro, and Grok+Cursor bundles."
-    },
-    {
-      "date": "2026-12-05",
-      "title": "SheerID student verification bots in 2026: clawback risks, real student deals, and safer options",
-      "url": "https://aisubmart.com/en/post-sheerid-student-bot-risks-guide",
-      "summary": "Why Telegram SheerID student verification bots trigger batch clawbacks in 2026, which AI student discounts exist, and safer low-cost alternatives."
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Google AI refund and cancel guide: web, Google Play, and Apple steps",
-      "url": "https://aisubmart.com/en/post-google-ai-refund-cancel-guide",
-      "summary": "How to cancel Google AI Pro or Ultra auto-renewal and request a refund across Google One web, Google Play, and Apple App Store without losing Drive files."
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Gemini Pro vs Jio ready accounts: pricing, clawback risks, and 4 delivery checks",
-      "url": "https://aisubmart.com/en/post-gemini-pro-jio-ready-account-guide",
-      "summary": "How Jio-promo Gemini Pro ready accounts differ from standard Google AI Pro accounts: clawback risk, 5 TB storage, and 4 delivery checks."
     }
   ]
 }

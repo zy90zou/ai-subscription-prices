@@ -51,16 +51,16 @@
 ## 三、最新实测与变动文章（每日自动同步）
 
 <!-- AUTO-LATEST-ZH:START -->
+- `2026-12-09` · [设计剪辑与音视频 AI 会员怎么凑最省：Canva、CapCut、可灵与 HeyGen 组合账](https://aisubmart.com/post-ai-creative-tools-bundle-guide)
+- `2026-12-09` · [Claude Max 5x 与 20x 怎么选：iOS 渠道直充、额度倍率与重度 Claude Code 成本账](https://aisubmart.com/post-claude-max-5x-20x-ios-topup-guide)
+- `2026-12-09` · [ChatGPT 5x、20x 与 50x 官方直充怎么选：高配 Pro 档位与 Codex 额度实测账](https://aisubmart.com/post-chatgpt-pro-5x-20x-50x-tier-guide)
+- `2026-12-09` · [AI 会员代理与一件代发怎么选货源：2026 分销模式、利润空间与防踩坑清单](https://aisubmart.com/post-ai-subscription-reseller-agent-guide)
 - `2026-12-08` · [谷歌反重力周活破 500 万并重置额度后：Gemini Ultra 5x 与 20x 能跑多少量、怎么避开 bug 号](https://aisubmart.com/post-gemini-ultra-5x-20x-antigravity-quota-guide)
 - `2026-12-08` · [¥31 直充 ChatGPT Go 还是 ¥60 买 Plus 成品号：广告、GPT-6 推理与 Codex 权限拆账](https://aisubmart.com/post-chatgpt-go-topup-vs-plus-ready-account)
 - `2026-12-08` · [Grok、X 与 Cursor 三合一月卡怎么买：$8 Plus 够不够写代码，还是直接上 $30 Premium](https://aisubmart.com/post-grok-x-cursor-bundle-tier-buying-guide)
 - `2026-12-08` · [2026 AI 账号养号与防封实操手册：ChatGPT、Claude、Gemini 反重力与 Cursor 日常红线](https://aisubmart.com/post-ai-account-anti-ban-care-guide)
 - `2026-12-06` · [WildCard、OneKey 虚拟卡停运后，2026 国内怎么买 ChatGPT Plus、Claude Pro 和 Cursor](https://aisubmart.com/post-wildcard-shutdown-ai-payment-alternatives)
 - `2026-12-06` · [Claude Pro 与 Claude Max 怎么买最稳：iOS 渠道官方直充 vs 成品号风控实测](https://aisubmart.com/post-claude-ios-topup-vs-ready-account)
-- `2026-12-06` · [2026 买 AI 账号怎么选不踩坑：按三档预算配齐 ChatGPT、Claude、Gemini 与 Cursor](https://aisubmart.com/post-buy-ai-account-budget-guide-2026)
-- `2026-12-05` · [SheerID 学生认证机器人靠谱吗：批量封号风险、2026 正规学生优惠与平价替代](https://aisubmart.com/post-sheerid-student-bot-risks-guide)
-- `2026-12-05` · [Google AI 退款与取消自动续费实操：官网、Play 与苹果三条渠道对照](https://aisubmart.com/post-google-ai-refund-cancel-guide)
-- `2026-12-05` · [Gemini Pro 成品号与 Jio 成品号怎么选：低价来源、回收风险与 4 项验号步骤](https://aisubmart.com/post-gemini-pro-jio-ready-account-guide)
 <!-- AUTO-LATEST-ZH:END -->
 
 > 以上列表由 GitHub Actions 每日自动同步自 [aisubmart.com/feed.xml](https://aisubmart.com/feed.xml)，机器可读版见 [`latest-posts.json`](./latest-posts.json)。
