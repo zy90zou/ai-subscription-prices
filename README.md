@@ -51,16 +51,16 @@
 ## 三、最新实测与变动文章（每日自动同步）
 
 <!-- AUTO-LATEST-ZH:START -->
+- `2026-12-11` · [Google 12 月 9 日把 Gemini Agent 和 Minis 塞进 Workspace：个人 Google AI Pro 拿不到，哪些档能用](https://aisubmart.com/post-google-workspace-gemini-agent-minis)
+- `2026-12-11` · [Claude 12 月 8 日收紧密码学护栏：安全工程师能用什么，哪些数学问题会被误杀](https://aisubmart.com/post-claude-cryptanalysis-safeguards-usage-policy)
+- `2026-12-11` · [12 月 11 日 Custom GPT 正式停用：迁到 Plugin 会丢什么，什么时候干脆改用 Project](https://aisubmart.com/post-custom-gpts-retired-plugins-migration)
+- `2026-12-11` · [12 月 11 日 ChatGPT 旧语音模式正式退场：切到 GPT-Live 后各档时长与避坑账](https://aisubmart.com/post-chatgpt-voice-retires-gpt-live-limits)
 - `2026-12-09` · [设计剪辑与音视频 AI 会员怎么凑最省：Canva、CapCut、可灵与 HeyGen 组合账](https://aisubmart.com/post-ai-creative-tools-bundle-guide)
 - `2026-12-09` · [Claude Max 5x 与 20x 怎么选：iOS 渠道直充、额度倍率与重度 Claude Code 成本账](https://aisubmart.com/post-claude-max-5x-20x-ios-topup-guide)
 - `2026-12-09` · [ChatGPT 5x、20x 与 50x 官方直充怎么选：高配 Pro 档位与 Codex 额度实测账](https://aisubmart.com/post-chatgpt-pro-5x-20x-50x-tier-guide)
 - `2026-12-09` · [AI 会员代理与一件代发怎么选货源：2026 分销模式、利润空间与防踩坑清单](https://aisubmart.com/post-ai-subscription-reseller-agent-guide)
 - `2026-12-08` · [谷歌反重力周活破 500 万并重置额度后：Gemini Ultra 5x 与 20x 能跑多少量、怎么避开 bug 号](https://aisubmart.com/post-gemini-ultra-5x-20x-antigravity-quota-guide)
 - `2026-12-08` · [¥31 直充 ChatGPT Go 还是 ¥60 买 Plus 成品号：广告、GPT-6 推理与 Codex 权限拆账](https://aisubmart.com/post-chatgpt-go-topup-vs-plus-ready-account)
-- `2026-12-08` · [Grok、X 与 Cursor 三合一月卡怎么买：$8 Plus 够不够写代码，还是直接上 $30 Premium](https://aisubmart.com/post-grok-x-cursor-bundle-tier-buying-guide)
-- `2026-12-08` · [2026 AI 账号养号与防封实操手册：ChatGPT、Claude、Gemini 反重力与 Cursor 日常红线](https://aisubmart.com/post-ai-account-anti-ban-care-guide)
-- `2026-12-06` · [WildCard、OneKey 虚拟卡停运后，2026 国内怎么买 ChatGPT Plus、Claude Pro 和 Cursor](https://aisubmart.com/post-wildcard-shutdown-ai-payment-alternatives)
-- `2026-12-06` · [Claude Pro 与 Claude Max 怎么买最稳：iOS 渠道官方直充 vs 成品号风控实测](https://aisubmart.com/post-claude-ios-topup-vs-ready-account)
 <!-- AUTO-LATEST-ZH:END -->
 
 > 以上列表由 GitHub Actions 每日自动同步自 [aisubmart.com/feed.xml](https://aisubmart.com/feed.xml)，机器可读版见 [`latest-posts.json`](./latest-posts.json)。

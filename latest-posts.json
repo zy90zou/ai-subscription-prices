@@ -1,8 +1,32 @@
 {
-  "latest_post_date": "2026-12-09",
+  "latest_post_date": "2026-12-11",
   "source_zh": "https://aisubmart.com/feed.xml",
   "source_en": "https://aisubmart.com/en/feed.xml",
   "zh": [
+    {
+      "date": "2026-12-11",
+      "title": "Google 12 月 9 日把 Gemini Agent 和 Minis 塞进 Workspace：个人 Google AI Pro 拿不到，哪些档能用",
+      "url": "https://aisubmart.com/post-google-workspace-gemini-agent-minis",
+      "summary": "Google 12 月 9 日在 Workspace 推 Gemini Agent 与 Minis，排除个人号。拆清 $7/$14 权限线。"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Claude 12 月 8 日收紧密码学护栏：安全工程师能用什么，哪些数学问题会被误杀",
+      "url": "https://aisubmart.com/post-claude-cryptanalysis-safeguards-usage-policy",
+      "summary": "Anthropic 12 月 8 日在 Opus 5.5 等模型上线密码分析护栏，不设付费豁免。拆清放行与误伤边界。"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "12 月 11 日 Custom GPT 正式停用：迁到 Plugin 会丢什么，什么时候干脆改用 Project",
+      "url": "https://aisubmart.com/post-custom-gpts-retired-plugins-migration",
+      "summary": "OpenAI 12 月 11 日停用 Custom GPT。迁到 Plugin 会丢 Actions、草稿与公开权限，附替代选法。"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "12 月 11 日 ChatGPT 旧语音模式正式退场：切到 GPT-Live 后各档时长与避坑账",
+      "url": "https://aisubmart.com/post-chatgpt-voice-retires-gpt-live-limits",
+      "summary": "OpenAI 12 月 11 日下线旧语音并默认 GPT-Live。拆清各档 24 小时滚动时长、视频例外与隐私开关。"
+    },
     {
       "date": "2026-12-09",
       "title": "设计剪辑与音视频 AI 会员怎么凑最省：Canva、CapCut、可灵与 HeyGen 组合账",
@@ -38,33 +62,33 @@
       "title": "¥31 直充 ChatGPT Go 还是 ¥60 买 Plus 成品号：广告、GPT-6 推理与 Codex 权限拆账",
       "url": "https://aisubmart.com/post-chatgpt-go-topup-vs-plus-ready-account",
       "summary": "预算几十块，选 ¥31 直充 ChatGPT Go 还是 ¥60 独享 Plus 成品号？对比广告、GPT-6 推理与 Codex 权限。"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Grok、X 与 Cursor 三合一月卡怎么买：$8 Plus 够不够写代码，还是直接上 $30 Premium",
-      "url": "https://aisubmart.com/post-grok-x-cursor-bundle-tier-buying-guide",
-      "summary": "Grok、X 与 Cursor 三合一买 $8 Plus 还是 $30 Premium？拆解四档共池额度、Agent 门槛与账号绑定注意。"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "2026 AI 账号养号与防封实操手册：ChatGPT、Claude、Gemini 反重力与 Cursor 日常红线",
-      "url": "https://aisubmart.com/post-ai-account-anti-ban-care-guide",
-      "summary": "刚买的 ChatGPT、Claude、Gemini 反重力或 Cursor 账号怎么用不封号？汇总节点固定、改密时机、终端同区与并发红线。"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "WildCard、OneKey 虚拟卡停运后，2026 国内怎么买 ChatGPT Plus、Claude Pro 和 Cursor",
-      "url": "https://aisubmart.com/post-wildcard-shutdown-ai-payment-alternatives",
-      "summary": "WildCard、OneKey 停运后，2026 国内怎么开通 ChatGPT Plus、Claude 与 Cursor？对比礼品卡、直充与成品号。"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Claude Pro 与 Claude Max 怎么买最稳：iOS 渠道官方直充 vs 成品号风控实测",
-      "url": "https://aisubmart.com/post-claude-ios-topup-vs-ready-account",
-      "summary": "买 Claude Pro 或 Max 怕被封号？拆解网页绑卡、低价成品号与 iOS 渠道官方直充的风控差异，附防弹 KYC 的 4 条使用底线。"
     }
   ],
   "en": [
+    {
+      "date": "2026-12-11",
+      "title": "Google rolls out Gemini Agent and Minis to Workspace on Dec 9: excluded plans and the $7 vs $14 split",
+      "url": "https://aisubmart.com/en/post-google-workspace-gemini-agent-minis",
+      "summary": "Google launched the Workspace Gemini Agent and Minis on Dec 9, 2026, excluding personal Google One and Education plans. Compare $7 Starter vs $14 Standard."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Custom GPTs retire on Dec 11: what breaks when migrating to Plugins, and when to use Projects instead",
+      "url": "https://aisubmart.com/en/post-custom-gpts-retired-plugins-migration",
+      "summary": "Custom GPTs retire Dec 11, 2026 across ChatGPT. See what Migrate to plugin keeps, what breaks (Actions, drafts, sharing), and when Projects fit."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Claude tightens cryptanalysis safeguards on Dec 8: what stays allowed, and which math work risks false positives",
+      "url": "https://aisubmart.com/en/post-claude-cryptanalysis-safeguards-usage-policy",
+      "summary": "Anthropic rolled out new cryptanalysis safeguards on Opus 5.5, Fable 5.2, and Mythos 5.2 on Dec 8, 2026, with no paid exemptions. See what stays allowed."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "ChatGPT retires Advanced and Standard Voice on Dec 11: GPT-Live limits, exceptions, and privacy checks",
+      "url": "https://aisubmart.com/en/post-chatgpt-voice-retires-gpt-live-limits",
+      "summary": "OpenAI retires Advanced and Standard Voice on Dec 11, 2026, defaulting to GPT-Live. Check rolling 24h limits, video exceptions, and audio retention."
+    },
     {
       "date": "2026-12-09",
       "title": "How to pick an AI subscription reseller & dropshipping supplier in 2026: margins, models, and red flags",
@@ -100,30 +124,6 @@
       "title": "ChatGPT Go personal top-up vs a budget Plus ready account: ads, GPT-6 reasoning, and Codex compared",
       "url": "https://aisubmart.com/en/post-chatgpt-go-topup-vs-plus-ready-account",
       "summary": "Comparing an $8 ChatGPT Go personal top-up against a low-cost ChatGPT Plus solo account: ads, GPT-6 reasoning caps, Codex access, and chat ownership."
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Buying the Grok + X + Cursor bundle: is $8 Plus enough for coding, or do you need $30 Premium?",
-      "url": "https://aisubmart.com/en/post-grok-x-cursor-bundle-tier-buying-guide",
-      "summary": "Should you buy the $8 Plus or $30 Premium Grok + X + Cursor bundle? Shared quota multipliers (1x to 50x), Cursor agent gates, and account linking."
-    },
-    {
-      "date": "2026-12-08",
-      "title": "2026 AI account anti-ban and hygiene guide: daily rules for ChatGPT, Claude, Gemini Antigravity, and Cursor",
-      "url": "https://aisubmart.com/en/post-ai-account-anti-ban-care-guide",
-      "summary": "How to keep ChatGPT, Claude, Gemini Antigravity, and Cursor accounts from getting banned in 2026: IP rules, CLI routing, and 2FA timing."
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Claude Pro and Max: why Apple iOS top-ups survive longer than web cards and ready accounts",
-      "url": "https://aisubmart.com/en/post-claude-ios-topup-vs-ready-account",
-      "summary": "Comparing web card checkout, ready accounts, and Apple iOS billing for Claude Pro ($20) and Max ($100): why iOS triggers fewer bans plus 4 account rules."
-    },
-    {
-      "date": "2026-12-06",
-      "title": "After WildCard and OneKey shut down: 3 working ways to pay for ChatGPT Plus, Claude Pro, and Cursor in 2026",
-      "url": "https://aisubmart.com/en/post-wildcard-shutdown-ai-payment-alternatives",
-      "summary": "After WildCard and OneKey shut down, compare 3 ways to pay for ChatGPT Plus, Claude Pro, and Cursor in 2026: gift cards, top-ups, and solo accounts."
     }
   ]
 }
