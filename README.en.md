@@ -46,16 +46,16 @@ An open, source-checked tracker of consumer AI subscription tiers, hidden usage 
 ## 3. Latest Field Notes (Auto-Synced Daily)
 
 <!-- AUTO-LATEST-EN:START -->
+- `2026-12-12` · [OpenAI digital gift cards explained: US-only rules, wallet traps, and what your balance cannot pay](https://aisubmart.com/en/post-openai-gift-cards-us-rules-wallet-limits)
+- `2026-12-12` · [OpenAI and Moonshot launch 24-hour ChatGPT account pauses: escalation ladder, false-alarm boundaries, and workspace lockouts](https://aisubmart.com/en/post-chatgpt-24h-safety-pause-moonshot-rules)
+- `2026-12-12` · [GPT-6.3 Astra lands Dec 11: 3x quotas for Plus and Pro, native audio/video, and persistent mode math](https://aisubmart.com/en/post-gpt-6-3-astra-3x-quota-persistent-mode)
+- `2026-12-12` · [ChatGPT Dotmail (@dotmail.com) hands-on guide: delegating tasks by email without linking your inbox](https://aisubmart.com/en/post-chatgpt-dotmail-agent-email-guide)
 - `2026-12-11` · [Google rolls out Gemini Agent and Minis to Workspace on Dec 9: excluded plans and the $7 vs $14 split](https://aisubmart.com/en/post-google-workspace-gemini-agent-minis)
 - `2026-12-11` · [Custom GPTs retire on Dec 11: what breaks when migrating to Plugins, and when to use Projects instead](https://aisubmart.com/en/post-custom-gpts-retired-plugins-migration)
 - `2026-12-11` · [Claude tightens cryptanalysis safeguards on Dec 8: what stays allowed, and which math work risks false positives](https://aisubmart.com/en/post-claude-cryptanalysis-safeguards-usage-policy)
 - `2026-12-11` · [ChatGPT retires Advanced and Standard Voice on Dec 11: GPT-Live limits, exceptions, and privacy checks](https://aisubmart.com/en/post-chatgpt-voice-retires-gpt-live-limits)
 - `2026-12-09` · [How to pick an AI subscription reseller & dropshipping supplier in 2026: margins, models, and red flags](https://aisubmart.com/en/post-ai-subscription-reseller-agent-guide)
 - `2026-12-09` · [Claude Max 5x vs 20x in 2026: iOS direct top-up, quota multipliers, and heavy Claude Code math](https://aisubmart.com/en/post-claude-max-5x-20x-ios-topup-guide)
-- `2026-12-09` · [ChatGPT 5x, 20x, and 50x official top-ups compared: high-tier Pro quotas and Codex math](https://aisubmart.com/en/post-chatgpt-pro-5x-20x-50x-tier-guide)
-- `2026-12-09` · [Budgeting creative AI subscriptions in 2026: combining Canva, CapCut, Kling, and HeyGen](https://aisubmart.com/en/post-ai-creative-tools-bundle-guide)
-- `2026-12-08` · [Gemini Ultra 5x vs 20x in Google Antigravity: real quota math after the Dec 5 reset](https://aisubmart.com/en/post-gemini-ultra-5x-20x-antigravity-quota-guide)
-- `2026-12-08` · [ChatGPT Go personal top-up vs a budget Plus ready account: ads, GPT-6 reasoning, and Codex compared](https://aisubmart.com/en/post-chatgpt-go-topup-vs-plus-ready-account)
 <!-- AUTO-LATEST-EN:END -->
 
 > Auto-synced daily via GitHub Actions from [aisubmart.com/en/feed.xml](https://aisubmart.com/en/feed.xml). Machine-readable feed: [`latest-posts.json`](./latest-posts.json).
