@@ -51,16 +51,16 @@
 ## 三、最新实测与变动文章（每日自动同步）
 
 <!-- AUTO-LATEST-ZH:START -->
+- `2026-12-13` · [OpenAI 12 月 9 日首次公布单次耗电：中位数 0.33 Wh，平均值却飙到 2.9 Wh，看懂 $20 月卡为何越限越紧](https://aisubmart.com/post-openai-energy-report-why-20-plans-cap-power-users)
+- `2026-12-13` · [Anthropic 12 月 10 日发 Model 7 风险更新：下一代旗舰预训练延至明年 1 月，对 Claude 订户有什么影响](https://aisubmart.com/post-anthropic-model-7-risk-report-pretraining-delay)
+- `2026-12-13` · [AI 订阅超市代理与合伙人实操手册：为什么建议直接升合伙人（再低 5%）、佣金怎么算、售后谁兜底](https://aisubmart.com/post-aisubmart-agent-partner-playbook)
+- `2026-12-13` · [12 月 15 日 OpenAI 正式关停自助微调：倒计时 48 小时，旧模型还能推理多久、哪四类接口会直接报错](https://aisubmart.com/post-openai-self-serve-finetuning-cutoff-dec15)
 - `2026-12-12` · [OpenAI 联手 Moonshot 上线 ChatGPT 24 小时强制暂停：触发阶梯、误伤边界与团队账号连坐风险](https://aisubmart.com/post-chatgpt-24h-safety-pause-moonshot-rules)
 - `2026-12-12` · [OpenAI 官方礼品卡上线：国内用户能用它绕开外卡付 ChatGPT Plus 吗，6 条硬限制一次拆清](https://aisubmart.com/post-openai-gift-cards-us-rules-wallet-limits)
 - `2026-12-12` · [GPT-6.3 Astra 12 月 11 日发布：Plus 与 Pro 额度翻 3 倍，原生音视频与持久模式该怎么算账](https://aisubmart.com/post-gpt-6-3-astra-3x-quota-persistent-mode)
 - `2026-12-12` · [ChatGPT 推出 @dotmail.com 专属代理邮箱：不绑 Gmail 也能转发派活，但有一处自动回复暗坑](https://aisubmart.com/post-chatgpt-dotmail-agent-email-guide)
 - `2026-12-11` · [Google 12 月 9 日把 Gemini Agent 和 Minis 塞进 Workspace：个人 Google AI Pro 拿不到，哪些档能用](https://aisubmart.com/post-google-workspace-gemini-agent-minis)
 - `2026-12-11` · [Claude 12 月 8 日收紧密码学护栏：安全工程师能用什么，哪些数学问题会被误杀](https://aisubmart.com/post-claude-cryptanalysis-safeguards-usage-policy)
-- `2026-12-11` · [12 月 11 日 Custom GPT 正式停用：迁到 Plugin 会丢什么，什么时候干脆改用 Project](https://aisubmart.com/post-custom-gpts-retired-plugins-migration)
-- `2026-12-11` · [12 月 11 日 ChatGPT 旧语音模式正式退场：切到 GPT-Live 后各档时长与避坑账](https://aisubmart.com/post-chatgpt-voice-retires-gpt-live-limits)
-- `2026-12-09` · [设计剪辑与音视频 AI 会员怎么凑最省：Canva、CapCut、可灵与 HeyGen 组合账](https://aisubmart.com/post-ai-creative-tools-bundle-guide)
-- `2026-12-09` · [Claude Max 5x 与 20x 怎么选：iOS 渠道直充、额度倍率与重度 Claude Code 成本账](https://aisubmart.com/post-claude-max-5x-20x-ios-topup-guide)
 <!-- AUTO-LATEST-ZH:END -->
 
 > 以上列表由 GitHub Actions 每日自动同步自 [aisubmart.com/feed.xml](https://aisubmart.com/feed.xml)，机器可读版见 [`latest-posts.json`](./latest-posts.json)。

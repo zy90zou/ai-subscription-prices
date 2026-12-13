@@ -1,8 +1,32 @@
 {
-  "latest_post_date": "2026-12-12",
+  "latest_post_date": "2026-12-13",
   "source_zh": "https://aisubmart.com/feed.xml",
   "source_en": "https://aisubmart.com/en/feed.xml",
   "zh": [
+    {
+      "date": "2026-12-13",
+      "title": "OpenAI 12 月 9 日首次公布单次耗电：中位数 0.33 Wh，平均值却飙到 2.9 Wh，看懂 $20 月卡为何越限越紧",
+      "url": "https://aisubmart.com/post-openai-energy-report-why-20-plans-cap-power-users",
+      "summary": "OpenAI 12 月 9 日公布真实推理耗电：中位数 0.33 Wh，平均值 2.9 Wh 反超 P90。一张表看懂 $20 月卡为何越限越紧。"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Anthropic 12 月 10 日发 Model 7 风险更新：下一代旗舰预训练延至明年 1 月，对 Claude 订户有什么影响",
+      "url": "https://aisubmart.com/post-anthropic-model-7-risk-report-pretraining-delay",
+      "summary": "Anthropic 12 月 10 日发 Model 7 风险更新，自动化研发升为不确定，下代预训练延至明年 1 月。拆清对 Claude 订户的影响。"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "AI 订阅超市代理与合伙人实操手册：为什么建议直接升合伙人（再低 5%）、佣金怎么算、售后谁兜底",
+      "url": "https://aisubmart.com/post-aisubmart-agent-partner-playbook",
+      "summary": "AI 订阅超市代理与合伙人怎么选？合伙人拿货价比代理再低 5%，满 3 万流水免费升，售后全交主站客服，附三条推广账。"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "12 月 15 日 OpenAI 正式关停自助微调：倒计时 48 小时，旧模型还能推理多久、哪四类接口会直接报错",
+      "url": "https://aisubmart.com/post-openai-self-serve-finetuning-cutoff-dec15",
+      "summary": "OpenAI 12 月 15 日关停自助微调 API 与面板（较原定 1/6 提前）。列出 4 类停用接口、旧模型推理边界与 48 小时核对项。"
+    },
     {
       "date": "2026-12-12",
       "title": "OpenAI 联手 Moonshot 上线 ChatGPT 24 小时强制暂停：触发阶梯、误伤边界与团队账号连坐风险",
@@ -38,33 +62,33 @@
       "title": "Claude 12 月 8 日收紧密码学护栏：安全工程师能用什么，哪些数学问题会被误杀",
       "url": "https://aisubmart.com/post-claude-cryptanalysis-safeguards-usage-policy",
       "summary": "Anthropic 12 月 8 日在 Opus 5.5 等模型上线密码分析护栏，不设付费豁免。拆清放行与误伤边界。"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "12 月 11 日 Custom GPT 正式停用：迁到 Plugin 会丢什么，什么时候干脆改用 Project",
-      "url": "https://aisubmart.com/post-custom-gpts-retired-plugins-migration",
-      "summary": "OpenAI 12 月 11 日停用 Custom GPT。迁到 Plugin 会丢 Actions、草稿与公开权限，附替代选法。"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "12 月 11 日 ChatGPT 旧语音模式正式退场：切到 GPT-Live 后各档时长与避坑账",
-      "url": "https://aisubmart.com/post-chatgpt-voice-retires-gpt-live-limits",
-      "summary": "OpenAI 12 月 11 日下线旧语音并默认 GPT-Live。拆清各档 24 小时滚动时长、视频例外与隐私开关。"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "设计剪辑与音视频 AI 会员怎么凑最省：Canva、CapCut、可灵与 HeyGen 组合账",
-      "url": "https://aisubmart.com/post-ai-creative-tools-bundle-guide",
-      "summary": "Canva、CapCut、可灵和 HeyGen 全按官方月付买齐要 ¥580/月？拆成「年卡底座 + 按需月卡」，实测把月均支出压到一半以下。"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Claude Max 5x 与 20x 怎么选：iOS 渠道直充、额度倍率与重度 Claude Code 成本账",
-      "url": "https://aisubmart.com/post-claude-max-5x-20x-ios-topup-guide",
-      "summary": "Claude Pro 跑 Claude Code 动不动触顶？对比 Max 5x 与 20x 额度倍率、iOS CDK 直充原理和每周触顶回本线。"
     }
   ],
   "en": [
+    {
+      "date": "2026-12-13",
+      "title": "OpenAI's Dec 9 energy report: 0.33 Wh median vs 2.9 Wh average explains why $20 AI plans keep capping heavy users",
+      "url": "https://aisubmart.com/en/post-openai-energy-report-why-20-plans-cap-power-users",
+      "summary": "OpenAI's Dec 9 telemetry shows 0.33 Wh median vs 2.9 Wh average per query (above P90), explaining why flat $20 plans tighten caps on heavy users."
+    },
+    {
+      "date": "2026-12-13",
+      "title": "OpenAI shuts down self-serve fine-tuning on Dec 15: what breaks in 48 hours and how long old checkpoints keep running",
+      "url": "https://aisubmart.com/en/post-openai-self-serve-finetuning-cutoff-dec15",
+      "summary": "OpenAI shuts down self-serve fine-tuning APIs and dashboard on Dec 15 (moved up from Jan 6). See the 4 closing endpoints and what keeps running."
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Anthropic's Dec 10 Model 7 risk update: next frontier pretraining delayed to January and what Claude subscribers should expect",
+      "url": "https://aisubmart.com/en/post-anthropic-model-7-risk-report-pretraining-delay",
+      "summary": "Anthropic's Dec 10 Model 7 update raises AI R&D risk to uncertain and delays next frontier pretraining to Jan 2027. See what changes for Claude payers."
+    },
+    {
+      "date": "2026-12-13",
+      "title": "AI Sub Mart agent & partner playbook: why upgrading straight to Partner saves 5% on every order",
+      "url": "https://aisubmart.com/en/post-aisubmart-agent-partner-playbook",
+      "summary": "AI Sub Mart Lifetime Agent vs Partner: Partner wholesale sits 5% below Agent rates, with full online support handoff and WeChat/Alipay/USDT payouts."
+    },
     {
       "date": "2026-12-12",
       "title": "OpenAI digital gift cards explained: US-only rules, wallet traps, and what your balance cannot pay",
@@ -100,30 +124,6 @@
       "title": "Custom GPTs retire on Dec 11: what breaks when migrating to Plugins, and when to use Projects instead",
       "url": "https://aisubmart.com/en/post-custom-gpts-retired-plugins-migration",
       "summary": "Custom GPTs retire Dec 11, 2026 across ChatGPT. See what Migrate to plugin keeps, what breaks (Actions, drafts, sharing), and when Projects fit."
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Claude tightens cryptanalysis safeguards on Dec 8: what stays allowed, and which math work risks false positives",
-      "url": "https://aisubmart.com/en/post-claude-cryptanalysis-safeguards-usage-policy",
-      "summary": "Anthropic rolled out new cryptanalysis safeguards on Opus 5.5, Fable 5.2, and Mythos 5.2 on Dec 8, 2026, with no paid exemptions. See what stays allowed."
-    },
-    {
-      "date": "2026-12-11",
-      "title": "ChatGPT retires Advanced and Standard Voice on Dec 11: GPT-Live limits, exceptions, and privacy checks",
-      "url": "https://aisubmart.com/en/post-chatgpt-voice-retires-gpt-live-limits",
-      "summary": "OpenAI retires Advanced and Standard Voice on Dec 11, 2026, defaulting to GPT-Live. Check rolling 24h limits, video exceptions, and audio retention."
-    },
-    {
-      "date": "2026-12-09",
-      "title": "How to pick an AI subscription reseller & dropshipping supplier in 2026: margins, models, and red flags",
-      "url": "https://aisubmart.com/en/post-ai-subscription-reseller-agent-guide",
-      "summary": "Comparing bulk stock, dropshipping, and white-label AI subscription reselling in 2026, plus 3 supplier checks and our open partner program."
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Claude Max 5x vs 20x in 2026: iOS direct top-up, quota multipliers, and heavy Claude Code math",
-      "url": "https://aisubmart.com/en/post-claude-max-5x-20x-ios-topup-guide",
-      "summary": "Hitting Claude Pro limits in Claude Code? Compare Max 5x vs 20x multipliers, iOS CDK top-up advantages, and weekly cap breakeven math."
     }
   ]
 }
