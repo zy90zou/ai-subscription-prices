@@ -46,16 +46,16 @@ An open, source-checked tracker of consumer AI subscription tiers, hidden usage 
 ## 3. Latest Field Notes (Auto-Synced Daily)
 
 <!-- AUTO-LATEST-EN:START -->
+- `2026-12-14` · [NBER 174M-customer study: over half of AI subscribers cancel within a year (20%–45% retention) and why annual plans backfire](https://aisubmart.com/en/post-nber-ai-subscription-churn-retention-math)
+- `2026-12-14` · [Google DeepMind releases Gemini Transcribe 1 on Dec 10: 8-hour batch audio, 93 languages, and the 15-minute diarization catch](https://aisubmart.com/en/post-gemini-transcribe-1-8h-audio-limits)
+- `2026-12-14` · [Gemini Notebook gets Gemini 4 reasoning: 93% fewer hallucinations, 33% faster queries, and what requires a paid plan](https://aisubmart.com/en/post-gemini-notebook-4-upgrades-paid-vs-free)
+- `2026-12-14` · [Gemini 4 Live (0.39s latency & proactive video) vs ChatGPT GPT-Live: which voice subscription wins in Dec 2026](https://aisubmart.com/en/post-gemini-4-live-vs-gpt-live-voice-comparison)
 - `2026-12-13` · [OpenAI's Dec 9 energy report: 0.33 Wh median vs 2.9 Wh average explains why $20 AI plans keep capping heavy users](https://aisubmart.com/en/post-openai-energy-report-why-20-plans-cap-power-users)
 - `2026-12-13` · [OpenAI shuts down self-serve fine-tuning on Dec 15: what breaks in 48 hours and how long old checkpoints keep running](https://aisubmart.com/en/post-openai-self-serve-finetuning-cutoff-dec15)
 - `2026-12-13` · [Anthropic's Dec 10 Model 7 risk update: next frontier pretraining delayed to January and what Claude subscribers should expect](https://aisubmart.com/en/post-anthropic-model-7-risk-report-pretraining-delay)
 - `2026-12-13` · [AI Sub Mart agent & partner playbook: why upgrading straight to Partner saves 5% on every order](https://aisubmart.com/en/post-aisubmart-agent-partner-playbook)
 - `2026-12-12` · [OpenAI digital gift cards explained: US-only rules, wallet traps, and what your balance cannot pay](https://aisubmart.com/en/post-openai-gift-cards-us-rules-wallet-limits)
 - `2026-12-12` · [OpenAI and Moonshot launch 24-hour ChatGPT account pauses: escalation ladder, false-alarm boundaries, and workspace lockouts](https://aisubmart.com/en/post-chatgpt-24h-safety-pause-moonshot-rules)
-- `2026-12-12` · [GPT-6.3 Astra lands Dec 11: 3x quotas for Plus and Pro, native audio/video, and persistent mode math](https://aisubmart.com/en/post-gpt-6-3-astra-3x-quota-persistent-mode)
-- `2026-12-12` · [ChatGPT Dotmail (@dotmail.com) hands-on guide: delegating tasks by email without linking your inbox](https://aisubmart.com/en/post-chatgpt-dotmail-agent-email-guide)
-- `2026-12-11` · [Google rolls out Gemini Agent and Minis to Workspace on Dec 9: excluded plans and the $7 vs $14 split](https://aisubmart.com/en/post-google-workspace-gemini-agent-minis)
-- `2026-12-11` · [Custom GPTs retire on Dec 11: what breaks when migrating to Plugins, and when to use Projects instead](https://aisubmart.com/en/post-custom-gpts-retired-plugins-migration)
 <!-- AUTO-LATEST-EN:END -->
 
 > Auto-synced daily via GitHub Actions from [aisubmart.com/en/feed.xml](https://aisubmart.com/en/feed.xml). Machine-readable feed: [`latest-posts.json`](./latest-posts.json).

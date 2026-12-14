@@ -1,8 +1,32 @@
 {
-  "latest_post_date": "2026-12-13",
+  "latest_post_date": "2026-12-14",
   "source_zh": "https://aisubmart.com/feed.xml",
   "source_en": "https://aisubmart.com/en/feed.xml",
   "zh": [
+    {
+      "date": "2026-12-14",
+      "title": "NBER 1.74 亿人账单实测：AI 订阅一年流失超半数、留存仅 20%–45%，为什么普通人不该锁年费",
+      "url": "https://aisubmart.com/post-nber-ai-subscription-churn-retention-math",
+      "summary": "NBER 统计 1.74 亿消费者账单：AI 订阅付费率 2.9%，一年留存仅 20%–45%。算清为什么普通人不该锁年费。"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Google 12 月 10 日发布 Gemini Transcribe 1：单次转写 8 小时录音，但说话人分离只支持 15 分钟内",
+      "url": "https://aisubmart.com/post-gemini-transcribe-1-8h-audio-limits",
+      "summary": "DeepMind 12 月 10 日发 Gemini Transcribe 1：单文件转写 8 小时、93 语种，但说话人分离仅支持 15 分钟内。"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Gemini Notebook（原 NotebookLM）接上 Gemini 4 推理：幻觉降 93%、提速 33%，免费版和付费版差在哪",
+      "url": "https://aisubmart.com/post-gemini-notebook-4-upgrades-paid-vs-free",
+      "summary": "Gemini Notebook 接上 Gemini 4 后幻觉降 93%、复杂查询快 33%、支持 600 源。拆清免费版与付费版权限线。"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Gemini 4 Live 上线 0.39 秒低延迟与主动看画面：对比 ChatGPT GPT-Live，语音和同传该给谁付钱",
+      "url": "https://aisubmart.com/post-gemini-4-live-vs-gpt-live-voice-comparison",
+      "summary": "Google 发 Gemini 4 Live（0.39 秒延迟与主动视频）及 70 语同传。对比 OpenAI GPT-Live，算清语音该给谁付钱。"
+    },
     {
       "date": "2026-12-13",
       "title": "OpenAI 12 月 9 日首次公布单次耗电：中位数 0.33 Wh，平均值却飙到 2.9 Wh，看懂 $20 月卡为何越限越紧",
@@ -38,33 +62,33 @@
       "title": "OpenAI 官方礼品卡上线：国内用户能用它绕开外卡付 ChatGPT Plus 吗，6 条硬限制一次拆清",
       "url": "https://aisubmart.com/post-openai-gift-cards-us-rules-wallet-limits",
       "summary": "OpenAI 推出 $15–$250 官方礼品卡，但严锁美区与美元账单，不能付苹果/谷歌订阅和 API 余额。6 条限制一次拆清。"
-    },
-    {
-      "date": "2026-12-12",
-      "title": "GPT-6.3 Astra 12 月 11 日发布：Plus 与 Pro 额度翻 3 倍，原生音视频与持久模式该怎么算账",
-      "url": "https://aisubmart.com/post-gpt-6-3-astra-3x-quota-persistent-mode",
-      "summary": "12 月 11 日发布 GPT-6.3 Astra：Plus/Pro 额度翻 3 倍、API 单价不变、新增原生音视频与 24 小时持久模式。"
-    },
-    {
-      "date": "2026-12-12",
-      "title": "ChatGPT 推出 @dotmail.com 专属代理邮箱：不绑 Gmail 也能转发派活，但有一处自动回复暗坑",
-      "url": "https://aisubmart.com/post-chatgpt-dotmail-agent-email-guide",
-      "summary": "OpenAI 为 Pro 和 Business 推出 @dotmail.com 代理邮箱，不用绑 Gmail 也能转发派活，但 Cc 抄送可能自动群回。"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Google 12 月 9 日把 Gemini Agent 和 Minis 塞进 Workspace：个人 Google AI Pro 拿不到，哪些档能用",
-      "url": "https://aisubmart.com/post-google-workspace-gemini-agent-minis",
-      "summary": "Google 12 月 9 日在 Workspace 推 Gemini Agent 与 Minis，排除个人号。拆清 $7/$14 权限线。"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Claude 12 月 8 日收紧密码学护栏：安全工程师能用什么，哪些数学问题会被误杀",
-      "url": "https://aisubmart.com/post-claude-cryptanalysis-safeguards-usage-policy",
-      "summary": "Anthropic 12 月 8 日在 Opus 5.5 等模型上线密码分析护栏，不设付费豁免。拆清放行与误伤边界。"
     }
   ],
   "en": [
+    {
+      "date": "2026-12-14",
+      "title": "NBER 174M-customer study: over half of AI subscribers cancel within a year (20%–45% retention) and why annual plans backfire",
+      "url": "https://aisubmart.com/en/post-nber-ai-subscription-churn-retention-math",
+      "summary": "An NBER study of 174M consumers finds 2.9% paid AI adoption and 20%–45% annual retention across major labs, showing why annual lock-in backfires."
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Google DeepMind releases Gemini Transcribe 1 on Dec 10: 8-hour batch audio, 93 languages, and the 15-minute diarization catch",
+      "url": "https://aisubmart.com/en/post-gemini-transcribe-1-8h-audio-limits",
+      "summary": "DeepMind's Dec 10 Gemini Transcribe 1 handles 8-hour batch audio across 93 languages, yet speaker diarization caps at 15 minutes. Plan audio chunks."
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Gemini Notebook gets Gemini 4 reasoning: 93% fewer hallucinations, 33% faster queries, and what requires a paid plan",
+      "url": "https://aisubmart.com/en/post-gemini-notebook-4-upgrades-paid-vs-free",
+      "summary": "Gemini Notebook on Gemini 4 cuts hallucinations 93% and speeds up complex queries 33% across 600 sources. See what stays free vs paid."
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Gemini 4 Live (0.39s latency & proactive video) vs ChatGPT GPT-Live: which voice subscription wins in Dec 2026",
+      "url": "https://aisubmart.com/en/post-gemini-4-live-vs-gpt-live-voice-comparison",
+      "summary": "Google's Gemini 4 Live hits 0.39s latency with proactive video and 70+ language Meet translation. Compare it against ChatGPT GPT-Live limits."
+    },
     {
       "date": "2026-12-13",
       "title": "OpenAI's Dec 9 energy report: 0.33 Wh median vs 2.9 Wh average explains why $20 AI plans keep capping heavy users",
@@ -100,30 +124,6 @@
       "title": "OpenAI and Moonshot launch 24-hour ChatGPT account pauses: escalation ladder, false-alarm boundaries, and workspace lockouts",
       "url": "https://aisubmart.com/en/post-chatgpt-24h-safety-pause-moonshot-rules",
       "summary": "OpenAI partnered with Moonshot on Dec 9, 2026 to add 24-hour ChatGPT account pauses across chats. See the 4-step ladder, metrics, and shared-seat risk."
-    },
-    {
-      "date": "2026-12-12",
-      "title": "GPT-6.3 Astra lands Dec 11: 3x quotas for Plus and Pro, native audio/video, and persistent mode math",
-      "url": "https://aisubmart.com/en/post-gpt-6-3-astra-3x-quota-persistent-mode",
-      "summary": "OpenAI launched GPT-6.3 Astra on Dec 11, 2026 with 3x ChatGPT quotas, unchanged $8/$40 API pricing, native video/audio, and 24-hour persistent mode."
-    },
-    {
-      "date": "2026-12-12",
-      "title": "ChatGPT Dotmail (@dotmail.com) hands-on guide: delegating tasks by email without linking your inbox",
-      "url": "https://aisubmart.com/en/post-chatgpt-dotmail-agent-email-guide",
-      "summary": "ChatGPT Pro and Business now get dedicated @dotmail.com agent addresses with no inbox OAuth, but copying clients in Cc can trigger auto-sent replies."
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Google rolls out Gemini Agent and Minis to Workspace on Dec 9: excluded plans and the $7 vs $14 split",
-      "url": "https://aisubmart.com/en/post-google-workspace-gemini-agent-minis",
-      "summary": "Google launched the Workspace Gemini Agent and Minis on Dec 9, 2026, excluding personal Google One and Education plans. Compare $7 Starter vs $14 Standard."
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Custom GPTs retire on Dec 11: what breaks when migrating to Plugins, and when to use Projects instead",
-      "url": "https://aisubmart.com/en/post-custom-gpts-retired-plugins-migration",
-      "summary": "Custom GPTs retire Dec 11, 2026 across ChatGPT. See what Migrate to plugin keeps, what breaks (Actions, drafts, sharing), and when Projects fit."
     }
   ]
 }
