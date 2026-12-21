@@ -1,8 +1,14 @@
 {
-  "latest_post_date": "2026-12-14",
+  "latest_post_date": "2026-12-21",
   "source_zh": "https://aisubmart.com/feed.xml",
   "source_en": "https://aisubmart.com/en/feed.xml",
   "zh": [
+    {
+      "date": "2026-12-21",
+      "title": "Gemini Helium 上线：API 标价没变，Google AI 订阅账怎么重算",
+      "url": "https://aisubmart.com/post-gemini-helium-google-ai-plans-pricing",
+      "summary": "12 月 18 日 Google 发布 Gemini Helium：单价仍为 $1.50/$7.50，输出省超 40%、编码降本 20%–30%。"
+    },
     {
       "date": "2026-12-14",
       "title": "NBER 1.74 亿人账单实测：AI 订阅一年流失超半数、留存仅 20%–45%，为什么普通人不该锁年费",
@@ -56,15 +62,15 @@
       "title": "OpenAI 联手 Moonshot 上线 ChatGPT 24 小时强制暂停：触发阶梯、误伤边界与团队账号连坐风险",
       "url": "https://aisubmart.com/post-chatgpt-24h-safety-pause-moonshot-rules",
       "summary": "OpenAI 12 月 9 日联手 Moonshot 上线 ChatGPT 24 小时强制暂停机制。拆清四级阶梯、实测拦截数据与拼车号连坐风险。"
-    },
-    {
-      "date": "2026-12-12",
-      "title": "OpenAI 官方礼品卡上线：国内用户能用它绕开外卡付 ChatGPT Plus 吗，6 条硬限制一次拆清",
-      "url": "https://aisubmart.com/post-openai-gift-cards-us-rules-wallet-limits",
-      "summary": "OpenAI 推出 $15–$250 官方礼品卡，但严锁美区与美元账单，不能付苹果/谷歌订阅和 API 余额。6 条限制一次拆清。"
     }
   ],
   "en": [
+    {
+      "date": "2026-12-21",
+      "title": "Gemini Helium Pricing & Google AI Plans: Same Rate, 40% Fewer Output Tokens",
+      "url": "https://aisubmart.com/en/post-gemini-helium-google-ai-plans-pricing",
+      "summary": "Google launched Gemini Helium on Dec 18 at $1.50/$7.50 per 1M tokens with 40%+ fewer output tokens. Here is what changes across Google AI plans."
+    },
     {
       "date": "2026-12-14",
       "title": "NBER 174M-customer study: over half of AI subscribers cancel within a year (20%–45% retention) and why annual plans backfire",
@@ -118,12 +124,6 @@
       "title": "OpenAI digital gift cards explained: US-only rules, wallet traps, and what your balance cannot pay",
       "url": "https://aisubmart.com/en/post-openai-gift-cards-us-rules-wallet-limits",
       "summary": "OpenAI's $15-$250 digital gift cards are US-only, USD-only, and web-only: they cannot pay App Store, Google Play, or API credits. Check 6 hard rules."
-    },
-    {
-      "date": "2026-12-12",
-      "title": "OpenAI and Moonshot launch 24-hour ChatGPT account pauses: escalation ladder, false-alarm boundaries, and workspace lockouts",
-      "url": "https://aisubmart.com/en/post-chatgpt-24h-safety-pause-moonshot-rules",
-      "summary": "OpenAI partnered with Moonshot on Dec 9, 2026 to add 24-hour ChatGPT account pauses across chats. See the 4-step ladder, metrics, and shared-seat risk."
     }
   ]
 }
