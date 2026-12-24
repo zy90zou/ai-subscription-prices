@@ -51,6 +51,7 @@
 ## 三、最新实测与变动文章（每日自动同步）
 
 <!-- AUTO-LATEST-ZH:START -->
+- `2026-12-24` · [Claude 5.6 假期额度翻倍：明午重置到期，别被这几条细则坑了](https://aisubmart.com/post-claude-5-6-holiday-2x-reset-rules)
 - `2026-12-21` · [Gemini Helium 上线：API 标价没变，Google AI 订阅账怎么重算](https://aisubmart.com/post-gemini-helium-google-ai-plans-pricing)
 - `2026-12-14` · [NBER 1.74 亿人账单实测：AI 订阅一年流失超半数、留存仅 20%–45%，为什么普通人不该锁年费](https://aisubmart.com/post-nber-ai-subscription-churn-retention-math)
 - `2026-12-14` · [Google 12 月 10 日发布 Gemini Transcribe 1：单次转写 8 小时录音，但说话人分离只支持 15 分钟内](https://aisubmart.com/post-gemini-transcribe-1-8h-audio-limits)
@@ -60,7 +61,6 @@
 - `2026-12-13` · [Anthropic 12 月 10 日发 Model 7 风险更新：下一代旗舰预训练延至明年 1 月，对 Claude 订户有什么影响](https://aisubmart.com/post-anthropic-model-7-risk-report-pretraining-delay)
 - `2026-12-13` · [AI 订阅超市代理与合伙人实操手册：为什么建议直接升合伙人（再低 5%）、佣金怎么算、售后谁兜底](https://aisubmart.com/post-aisubmart-agent-partner-playbook)
 - `2026-12-13` · [12 月 15 日 OpenAI 正式关停自助微调：倒计时 48 小时，旧模型还能推理多久、哪四类接口会直接报错](https://aisubmart.com/post-openai-self-serve-finetuning-cutoff-dec15)
-- `2026-12-12` · [OpenAI 联手 Moonshot 上线 ChatGPT 24 小时强制暂停：触发阶梯、误伤边界与团队账号连坐风险](https://aisubmart.com/post-chatgpt-24h-safety-pause-moonshot-rules)
 <!-- AUTO-LATEST-ZH:END -->
 
 > 以上列表由 GitHub Actions 每日自动同步自 [aisubmart.com/feed.xml](https://aisubmart.com/feed.xml)，机器可读版见 [`latest-posts.json`](./latest-posts.json)。

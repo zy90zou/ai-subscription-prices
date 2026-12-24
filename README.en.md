@@ -46,6 +46,7 @@ An open, source-checked tracker of consumer AI subscription tiers, hidden usage 
 ## 3. Latest Field Notes (Auto-Synced Daily)
 
 <!-- AUTO-LATEST-EN:START -->
+- `2026-12-24` · [Claude 5.6 Holiday 2x Limits: Reset Deadline & Fine Print](https://aisubmart.com/en/post-claude-5-6-holiday-2x-reset-rules)
 - `2026-12-21` · [Gemini Helium Pricing & Google AI Plans: Same Rate, 40% Fewer Output Tokens](https://aisubmart.com/en/post-gemini-helium-google-ai-plans-pricing)
 - `2026-12-14` · [NBER 174M-customer study: over half of AI subscribers cancel within a year (20%–45% retention) and why annual plans backfire](https://aisubmart.com/en/post-nber-ai-subscription-churn-retention-math)
 - `2026-12-14` · [Google DeepMind releases Gemini Transcribe 1 on Dec 10: 8-hour batch audio, 93 languages, and the 15-minute diarization catch](https://aisubmart.com/en/post-gemini-transcribe-1-8h-audio-limits)
@@ -55,7 +56,6 @@ An open, source-checked tracker of consumer AI subscription tiers, hidden usage 
 - `2026-12-13` · [OpenAI shuts down self-serve fine-tuning on Dec 15: what breaks in 48 hours and how long old checkpoints keep running](https://aisubmart.com/en/post-openai-self-serve-finetuning-cutoff-dec15)
 - `2026-12-13` · [Anthropic's Dec 10 Model 7 risk update: next frontier pretraining delayed to January and what Claude subscribers should expect](https://aisubmart.com/en/post-anthropic-model-7-risk-report-pretraining-delay)
 - `2026-12-13` · [AI Sub Mart agent & partner playbook: why upgrading straight to Partner saves 5% on every order](https://aisubmart.com/en/post-aisubmart-agent-partner-playbook)
-- `2026-12-12` · [OpenAI digital gift cards explained: US-only rules, wallet traps, and what your balance cannot pay](https://aisubmart.com/en/post-openai-gift-cards-us-rules-wallet-limits)
 <!-- AUTO-LATEST-EN:END -->
 
 > Auto-synced daily via GitHub Actions from [aisubmart.com/en/feed.xml](https://aisubmart.com/en/feed.xml). Machine-readable feed: [`latest-posts.json`](./latest-posts.json).
