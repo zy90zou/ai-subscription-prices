@@ -1,8 +1,14 @@
 {
-  "latest_post_date": "2026-12-25",
+  "latest_post_date": "2026-12-27",
   "source_zh": "https://aisubmart.com/feed.xml",
   "source_en": "https://aisubmart.com/en/feed.xml",
   "zh": [
+    {
+      "date": "2026-12-27",
+      "title": "ChatGPT Plus 1 个月免费试用拒卡：This offer can't be applied 与 $0 预授权排查",
+      "url": "https://aisubmart.com/post-chatgpt-plus-free-trial-card-declined",
+      "summary": "领取 ChatGPT Plus 1 个月免费试用拒卡或提示优惠不可用？拆清资格拦截、$0/$1 预授权与 PayPal 绕行顺序。"
+    },
     {
       "date": "2026-12-25",
       "title": "Google AI Pro 黑五与学生单被自动退订：15GB 降级、SheerID 卡死与自救清单",
@@ -56,15 +62,15 @@
       "title": "Anthropic 12 月 10 日发 Model 7 风险更新：下一代旗舰预训练延至明年 1 月，对 Claude 订户有什么影响",
       "url": "https://aisubmart.com/post-anthropic-model-7-risk-report-pretraining-delay",
       "summary": "Anthropic 12 月 10 日发 Model 7 风险更新，自动化研发升为不确定，下代预训练延至明年 1 月。拆清对 Claude 订户的影响。"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "AI 订阅超市代理与合伙人实操手册：为什么建议直接升合伙人（再低 5%）、佣金怎么算、售后谁兜底",
-      "url": "https://aisubmart.com/post-aisubmart-agent-partner-playbook",
-      "summary": "AI 订阅超市代理与合伙人怎么选？合伙人拿货价比代理再低 5%，满 3 万流水免费升，售后全交主站客服，附三条推广账。"
     }
   ],
   "en": [
+    {
+      "date": "2026-12-27",
+      "title": "ChatGPT Plus 1-Month Free Trial Card Declined: This Offer Can't Be Applied Fixes",
+      "url": "https://aisubmart.com/en/post-chatgpt-plus-free-trial-card-declined",
+      "summary": "Getting card declined or This offer can't be applied on the ChatGPT Plus 1-month free trial? Separate eligibility blocks from $0/$1 auth holds."
+    },
     {
       "date": "2026-12-25",
       "title": "Google AI Pro Auto-Canceled & Refunded: Storage, SheerID, and Next Steps",
@@ -118,12 +124,6 @@
       "title": "OpenAI shuts down self-serve fine-tuning on Dec 15: what breaks in 48 hours and how long old checkpoints keep running",
       "url": "https://aisubmart.com/en/post-openai-self-serve-finetuning-cutoff-dec15",
       "summary": "OpenAI shuts down self-serve fine-tuning APIs and dashboard on Dec 15 (moved up from Jan 6). See the 4 closing endpoints and what keeps running."
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Anthropic's Dec 10 Model 7 risk update: next frontier pretraining delayed to January and what Claude subscribers should expect",
-      "url": "https://aisubmart.com/en/post-anthropic-model-7-risk-report-pretraining-delay",
-      "summary": "Anthropic's Dec 10 Model 7 update raises AI R&D risk to uncertain and delays next frontier pretraining to Jan 2027. See what changes for Claude payers."
     }
   ]
 }
