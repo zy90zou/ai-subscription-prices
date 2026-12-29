@@ -1,8 +1,14 @@
 {
-  "latest_post_date": "2026-12-27",
+  "latest_post_date": "2026-12-29",
   "source_zh": "https://aisubmart.com/feed.xml",
   "source_en": "https://aisubmart.com/en/feed.xml",
   "zh": [
+    {
+      "date": "2026-12-29",
+      "title": "港区反重力还报 403？ToS 归属地、支付资料与缓存令牌排查",
+      "url": "https://aisubmart.com/post-antigravity-hk-403-tos-country-fix",
+      "summary": "反重力开放香港后仍报 403 或地区不可用？排查关键在 ToS 归属地 ≠ 支付资料。含 4 步查区、清令牌与验证过关。"
+    },
     {
       "date": "2026-12-27",
       "title": "ChatGPT Plus 1 个月免费试用拒卡：This offer can't be applied 与 $0 预授权排查",
@@ -56,15 +62,15 @@
       "title": "OpenAI 12 月 9 日首次公布单次耗电：中位数 0.33 Wh，平均值却飙到 2.9 Wh，看懂 $20 月卡为何越限越紧",
       "url": "https://aisubmart.com/post-openai-energy-report-why-20-plans-cap-power-users",
       "summary": "OpenAI 12 月 9 日公布真实推理耗电：中位数 0.33 Wh，平均值 2.9 Wh 反超 P90。一张表看懂 $20 月卡为何越限越紧。"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Anthropic 12 月 10 日发 Model 7 风险更新：下一代旗舰预训练延至明年 1 月，对 Claude 订户有什么影响",
-      "url": "https://aisubmart.com/post-anthropic-model-7-risk-report-pretraining-delay",
-      "summary": "Anthropic 12 月 10 日发 Model 7 风险更新，自动化研发升为不确定，下代预训练延至明年 1 月。拆清对 Claude 订户的影响。"
     }
   ],
   "en": [
+    {
+      "date": "2026-12-29",
+      "title": "Antigravity Hong Kong 403 \"Not Eligible\": ToS Country & OAuth Token Fix",
+      "url": "https://aisubmart.com/en/post-antigravity-hk-403-tos-country-fix",
+      "summary": "Still hitting 403 unsupported location in Antigravity on a Hong Kong IP? Fix ToS country vs Payments mismatches, stale OAuth tokens, and verification."
+    },
     {
       "date": "2026-12-27",
       "title": "ChatGPT Plus 1-Month Free Trial Card Declined: This Offer Can't Be Applied Fixes",
@@ -118,12 +124,6 @@
       "title": "OpenAI's Dec 9 energy report: 0.33 Wh median vs 2.9 Wh average explains why $20 AI plans keep capping heavy users",
       "url": "https://aisubmart.com/en/post-openai-energy-report-why-20-plans-cap-power-users",
       "summary": "OpenAI's Dec 9 telemetry shows 0.33 Wh median vs 2.9 Wh average per query (above P90), explaining why flat $20 plans tighten caps on heavy users."
-    },
-    {
-      "date": "2026-12-13",
-      "title": "OpenAI shuts down self-serve fine-tuning on Dec 15: what breaks in 48 hours and how long old checkpoints keep running",
-      "url": "https://aisubmart.com/en/post-openai-self-serve-finetuning-cutoff-dec15",
-      "summary": "OpenAI shuts down self-serve fine-tuning APIs and dashboard on Dec 15 (moved up from Jan 6). See the 4 closing endpoints and what keeps running."
     }
   ]
 }
