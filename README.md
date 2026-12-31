@@ -51,6 +51,7 @@
 ## 三、最新实测与变动文章（每日自动同步）
 
 <!-- AUTO-LATEST-ZH:START -->
+- `2026-12-31` · [2027 年 1 月 AI 涨价与停服日历：明早 Flash 翻倍、12/29 Gemini 4 失窃核实](https://aisubmart.com/post-jan-2027-ai-price-hikes-shutdowns-gemini-breach)
 - `2026-12-29` · [港区反重力还报 403？ToS 归属地、支付资料与缓存令牌排查](https://aisubmart.com/post-antigravity-hk-403-tos-country-fix)
 - `2026-12-27` · [ChatGPT Plus 1 个月免费试用拒卡：This offer can't be applied 与 $0 预授权排查](https://aisubmart.com/post-chatgpt-plus-free-trial-card-declined)
 - `2026-12-25` · [Google AI Pro 黑五与学生单被自动退订：15GB 降级、SheerID 卡死与自救清单](https://aisubmart.com/post-google-ai-pro-auto-cancel-refund-wave)
@@ -60,7 +61,6 @@
 - `2026-12-14` · [Google 12 月 10 日发布 Gemini Transcribe 1：单次转写 8 小时录音，但说话人分离只支持 15 分钟内](https://aisubmart.com/post-gemini-transcribe-1-8h-audio-limits)
 - `2026-12-14` · [Gemini Notebook（原 NotebookLM）接上 Gemini 4 推理：幻觉降 93%、提速 33%，免费版和付费版差在哪](https://aisubmart.com/post-gemini-notebook-4-upgrades-paid-vs-free)
 - `2026-12-14` · [Gemini 4 Live 上线 0.39 秒低延迟与主动看画面：对比 ChatGPT GPT-Live，语音和同传该给谁付钱](https://aisubmart.com/post-gemini-4-live-vs-gpt-live-voice-comparison)
-- `2026-12-13` · [OpenAI 12 月 9 日首次公布单次耗电：中位数 0.33 Wh，平均值却飙到 2.9 Wh，看懂 $20 月卡为何越限越紧](https://aisubmart.com/post-openai-energy-report-why-20-plans-cap-power-users)
 <!-- AUTO-LATEST-ZH:END -->
 
 > 以上列表由 GitHub Actions 每日自动同步自 [aisubmart.com/feed.xml](https://aisubmart.com/feed.xml)，机器可读版见 [`latest-posts.json`](./latest-posts.json)。

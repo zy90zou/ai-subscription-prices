@@ -1,8 +1,14 @@
 {
-  "latest_post_date": "2026-12-29",
+  "latest_post_date": "2026-12-31",
   "source_zh": "https://aisubmart.com/feed.xml",
   "source_en": "https://aisubmart.com/en/feed.xml",
   "zh": [
+    {
+      "date": "2026-12-31",
+      "title": "2027 年 1 月 AI 涨价与停服日历：明早 Flash 翻倍、12/29 Gemini 4 失窃核实",
+      "url": "https://aisubmart.com/post-jan-2027-ai-price-hikes-shutdowns-gemini-breach",
+      "summary": "明早 Gemini 3.8 Flash API 价格翻倍，消费端月费没涨。附 1 月停服表与 12/29 失窃核实。"
+    },
     {
       "date": "2026-12-29",
       "title": "港区反重力还报 403？ToS 归属地、支付资料与缓存令牌排查",
@@ -56,15 +62,15 @@
       "title": "Gemini 4 Live 上线 0.39 秒低延迟与主动看画面：对比 ChatGPT GPT-Live，语音和同传该给谁付钱",
       "url": "https://aisubmart.com/post-gemini-4-live-vs-gpt-live-voice-comparison",
       "summary": "Google 发 Gemini 4 Live（0.39 秒延迟与主动视频）及 70 语同传。对比 OpenAI GPT-Live，算清语音该给谁付钱。"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "OpenAI 12 月 9 日首次公布单次耗电：中位数 0.33 Wh，平均值却飙到 2.9 Wh，看懂 $20 月卡为何越限越紧",
-      "url": "https://aisubmart.com/post-openai-energy-report-why-20-plans-cap-power-users",
-      "summary": "OpenAI 12 月 9 日公布真实推理耗电：中位数 0.33 Wh，平均值 2.9 Wh 反超 P90。一张表看懂 $20 月卡为何越限越紧。"
     }
   ],
   "en": [
+    {
+      "date": "2026-12-31",
+      "title": "January 2027 AI Price Hikes & Shutdowns (Plus the Dec 29 Gemini 4 Breach)",
+      "url": "https://aisubmart.com/en/post-jan-2027-ai-price-hikes-shutdowns-gemini-breach",
+      "summary": "Gemini 3.8 Flash doubles tomorrow (Jan 1). Track Jan 4 Claude 2x cutoff, Jan 14 GPT-4o API shutdown, Jan 22 Opus 4.5 EOL, and Dec 29 breach facts."
+    },
     {
       "date": "2026-12-29",
       "title": "Antigravity Hong Kong 403 \"Not Eligible\": ToS Country & OAuth Token Fix",
@@ -118,12 +124,6 @@
       "title": "Gemini 4 Live (0.39s latency & proactive video) vs ChatGPT GPT-Live: which voice subscription wins in Dec 2026",
       "url": "https://aisubmart.com/en/post-gemini-4-live-vs-gpt-live-voice-comparison",
       "summary": "Google's Gemini 4 Live hits 0.39s latency with proactive video and 70+ language Meet translation. Compare it against ChatGPT GPT-Live limits."
-    },
-    {
-      "date": "2026-12-13",
-      "title": "OpenAI's Dec 9 energy report: 0.33 Wh median vs 2.9 Wh average explains why $20 AI plans keep capping heavy users",
-      "url": "https://aisubmart.com/en/post-openai-energy-report-why-20-plans-cap-power-users",
-      "summary": "OpenAI's Dec 9 telemetry shows 0.33 Wh median vs 2.9 Wh average per query (above P90), explaining why flat $20 plans tighten caps on heavy users."
     }
   ]
 }
